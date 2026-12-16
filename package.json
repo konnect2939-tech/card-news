@@ -3,13 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "node scripts/generate.mjs",
-    "check": "node scripts/generate.mjs --check"
-  },
-  "engines": {
-    "node": ">=22"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.21.0"
+    "check": "node scripts/check.mjs"
   }
 }

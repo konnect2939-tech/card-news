@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 매일 업데이트되는 금융 카드뉴스 사이트. 목표는 독자가 매일 카드뉴스를 보며 금융문맹에서 벗어나는 것. 요구사항 원문은 `index.md`.
 
-빌드 단계 없는 정적 사이트(GitHub Pages). 매일 아침 GitHub Actions가 Claude API로 그날 카드뉴스 JSON을 만들어 커밋한다.
+빌드 단계 없는 정적 사이트(GitHub Pages, https://konnect2939-tech.github.io/card-news/). 매일 09:00 KST Claude Code 예약 작업이 `DAILY.md` 지침대로 그날 카드뉴스 JSON을 만들어 `main`에 push하고, GitHub Actions가 배포한다. Claude API 키는 쓰지 않는다.
 
 ## 콘텐츠 규칙
 
@@ -46,11 +46,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## 명령
 
 ```bash
-npm ci                 # 의존성 (@anthropic-ai/sdk 하나)
-npm run check          # news/*.json 전체 검증, API 호출 없음
-npm run generate       # 오늘(KST) 카드뉴스 생성. .env 의 ANTHROPIC_API_KEY 필요. 이미 있으면 건너뜀
-node scripts/generate.mjs --force   # 오늘 것 다시 생성
-python -m http.server 8765          # 로컬 미리보기 (fetch 때문에 file:// 로는 안 열림)
+node scripts/check.mjs          # news/*.json·index.json 검증 (의존성 없음). 커밋 전 필수
+python -m http.server 8765      # 로컬 미리보기 (fetch 때문에 file:// 로는 안 열림)
 ```
 
 ## 구조
@@ -58,7 +55,7 @@ python -m http.server 8765          # 로컬 미리보기 (fetch 때문에 file:
 - 데이터와 화면이 분리돼 있다. `news/YYYY-MM-DD.json` 이 하루치 카드(문구, SVG, 출처), `news/index.json` 이 날짜 목록(최신순)이다. `index.html` 은 이 둘을 fetch 해서 그린다. 날짜 선택창, 이전/다음 버튼, 지난 카드뉴스 목록이 있고 `#YYYY-MM-DD` 해시로 특정 날짜를 연다.
 - 요일 스타일은 데이터가 아니라 `index.html` 의 `THEMES` 배열(getUTCDay 순서, 0=일)이 정한다. 같은 JSON이 날짜의 요일에 맞는 테마로 그려진다.
 - SVG는 색을 직접 쓰지 않고 자리표시자 `INK PAPER ACC UP DOWN MUTED` 를 쓴다. 테마의 `colors` 가 이를 실제 색으로 바꾼다. UP=상승(빨강 계열), DOWN=하락(파랑 계열).
-- `scripts/generate.mjs`: Claude API(`claude-opus-5-5`)를 두 번 부른다. 1단계는 web_search 로 뉴스 조사 노트, 2단계는 노트만으로 JSON 스키마에 맞춘 카드 작성. `validate()` 가 저장 전 관문이다(카드 순서, 길이, https 출처, SVG 금지 요소). 검증 실패 시 1회 재시도.
-- AI가 만든 내용은 신뢰하지 않는다. 생성기에서 SVG의 script/href/on* 등을 거부하고, `index.html` 은 텍스트를 이스케이프하고 SVG를 한 번 더 정리(safeSvg)한 뒤 넣는다. 둘 중 하나를 고칠 때 다른 쪽도 맞출 것.
-- `.github/workflows/daily.yml`: 매일 00:00 UTC(KST 09:00) 생성 → 검증 → news/ 커밋 → GitHub Pages 배포. main 에 push 하면 생성 없이 배포만. 저장소 Secret `ANTHROPIC_API_KEY` 필요.
+- `DAILY.md`: 예약 작업이 매일 따르는 생성 지침(조사 → 카드 작성 → index 갱신 → 검사 → push). 카드 규칙을 바꾸면 이 파일과 `scripts/check.mjs` 를 같이 고친다.
+- AI가 만든 내용은 신뢰하지 않는다. `scripts/check.mjs` 의 `validate()` 가 SVG의 script/href/on* 등을 거부하고, `index.html` 은 텍스트를 이스케이프하고 SVG를 한 번 더 정리(safeSvg)한 뒤 넣는다. 둘 중 하나를 고칠 때 다른 쪽도 맞출 것.
+- `.github/workflows/deploy.yml`: `main` push 시 검사 → GitHub Pages 배포. 생성은 하지 않는다.
 - 카드는 hover뿐 아니라 키보드 focus, 탭(click)으로도 본문이 열려야 한다.
