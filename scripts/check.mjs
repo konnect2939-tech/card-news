@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const NEWS_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "news");
 const TAGS = ["REAL ESTATE", "US STOCK"];
-const STEPS = ["HEADER", "BODY 01", "BODY 02", "BODY 03", "BODY 04", "OUTRO"];
+const STEPS = ["ISSUE", "WHY", "TOGETHER"]; // 주제당 카드 3장 고정
 const BANNED_SVG = /<\s*(script|foreignObject|image|use|a|iframe|style)\b|\son\w+\s*=|href|javascript:|url\s*\(/i;
 
 export function validate(news, date) {
@@ -21,13 +21,11 @@ export function validate(news, date) {
     if (t.tag !== TAGS[i]) errs.push(`${at}.tag는 ${TAGS[i]}여야 함`);
     if (!str(t.title, 60)) errs.push(`${at}.title 길이 오류`);
     const steps = (t.cards ?? []).map(c => c.step).join("|");
-    const full = STEPS.join("|");
-    const noBody4 = STEPS.filter(s => s !== "BODY 04").join("|");
-    if (steps !== full && steps !== noBody4) errs.push(`${at}.cards 순서 오류: ${steps}`);
+    if (steps !== STEPS.join("|")) errs.push(`${at}.cards는 ${STEPS.join(", ")} 3장이어야 함: ${steps}`);
     (t.cards ?? []).forEach((c, j) => {
       const ct = `${at}.cards[${j}]`;
       if (!str(c.headline, 40) || c.headline.split("\n").length > 3) errs.push(`${ct}.headline 길이 오류`);
-      if (!str(c.body, 400)) errs.push(`${ct}.body 길이 오류`);
+      if (!str(c.body, 340)) errs.push(`${ct}.body 길이 오류 (340자 이내)`);
       if (!str(c.svg, 8000)) errs.push(`${ct}.svg 길이 오류`);
       else if (BANNED_SVG.test(c.svg)) errs.push(`${ct}.svg에 허용되지 않은 요소/속성`);
     });
