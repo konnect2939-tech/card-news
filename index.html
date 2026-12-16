@@ -2,18 +2,28 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="카드뉴스">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
   <title>오늘의 금융 카드뉴스</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap">
   <style>
-    body { -webkit-font-smoothing: antialiased; word-break: keep-all; }
+    body { -webkit-font-smoothing: antialiased; word-break: keep-all; -webkit-tap-highlight-color: transparent;
+           /* 전체화면 앱으로 열 때 노치·홈 바에 가리지 않게 */
+           padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
     .card { transition: transform .25s ease, box-shadow .25s ease; }
-    .card:hover { transform: translateY(-4px); }
     .card .overlay { opacity: 0; transform: translateY(16px); transition: opacity .3s ease, transform .3s ease; pointer-events: none; }
-    .card:hover .overlay, .card:focus-visible .overlay, .card.open .overlay { opacity: 1; transform: none; pointer-events: auto; }
+    .card:focus-visible .overlay, .card.open .overlay { opacity: 1; transform: none; pointer-events: auto; }
+    /* 터치 기기는 탭 후 :hover 가 남아 다시 탭해도 안 닫히므로 마우스에서만 hover 로 연다 */
+    @media (hover: hover) { .card:hover { transform: translateY(-4px); } .card:hover .overlay { opacity: 1; transform: none; pointer-events: auto; } }
     @media (prefers-reduced-motion: reduce) { .card, .card .overlay { transition: none; } .card:hover { transform: none; } }
   </style>
 </head>
@@ -44,10 +54,19 @@
   <footer class="mt-20 border-t border-current">
     <div class="max-w-7xl mx-auto px-5 md:px-8 py-8 text-sm leading-relaxed">
       <p class="font-bold mb-3">출처</p>
-      <ul id="sources" class="space-y-1.5"></ul>
+      <ul id="sources"></ul>
       <p class="mt-6 opacity-60">이 카드뉴스는 금융 공부를 위한 정보이며 투자 권유가 아닙니다. 매일 아침 AI가 뉴스를 찾아 자동으로 만듭니다. 정확한 수치는 출처 기사에서 확인하세요.</p>
     </div>
   </footer>
+
+  <!-- 홈 화면 추가 안내: 모바일 첫 방문에 한 번 -->
+  <div id="a2hs" class="hidden fixed inset-x-3 z-50 mx-auto max-w-md rounded-2xl bg-neutral-900 text-white shadow-2xl p-3 pl-4 items-center gap-3 text-[15px] leading-snug"
+       style="bottom: calc(env(safe-area-inset-bottom) + 12px); font-family: system-ui, sans-serif" role="dialog" aria-label="홈 화면에 추가 안내">
+    <img src="icons/icon-192.png" alt="" class="w-11 h-11 rounded-xl shrink-0">
+    <p id="a2hsMsg" class="flex-1 min-w-0"></p>
+    <button id="a2hsGo" class="hidden h-11 px-4 rounded-xl bg-white text-black font-bold shrink-0">설치</button>
+    <button id="a2hsX" class="w-11 h-11 shrink-0 text-xl" aria-label="닫기">✕</button>
+  </div>
 
 <script>
 // 요일별 스타일(index.md). 인덱스 = Date.getUTCDay() (0=일).
@@ -138,6 +157,7 @@ function applyTheme(t, date) {
   document.querySelectorAll('.disp').forEach(el => el.style.fontFamily = t.disp);
   $('hdr').className = t.hdr;
   $('dayLabel').textContent = dayLabel(date);
+  document.querySelector('meta[name="theme-color"]').content = t.colors.PAPER;
 }
 
 function render(news) {
@@ -183,7 +203,7 @@ function render(news) {
   });
 
   $('sources').innerHTML = news.sources.map(s =>
-    /^https:\/\//.test(s.url) ? `<li><a class="underline underline-offset-4 hover:no-underline" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a></li>` : '').join('');
+    /^https:\/\//.test(s.url) ? `<li><a class="inline-block py-2 underline underline-offset-4 hover:no-underline" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a></li>` : '').join('');
   renderBoard(t, news.date);
 }
 
@@ -208,7 +228,7 @@ async function show(date) {
     return;
   }
   const res = await fetch(`news/${date}.json`, { cache: 'no-cache' }) // 매일 바뀌므로 캐시된 옛 데이터 방지;
-  if (!res.ok) { $('app').innerHTML = '<p class="py-28 text-center text-xl">불러오지 못했습니다.</p>'; return; }
+  if (!res.ok) { $('app').innerHTML = `<p class="py-28 text-center text-xl">${navigator.onLine ? '불러오지 못했습니다.' : '오프라인이라 이 날짜는 볼 수 없습니다.<br>한 번 본 날짜는 오프라인에서도 열립니다.'}</p>`; return; }
   render(await res.json());
 }
 
@@ -237,6 +257,23 @@ $('datePick').addEventListener('change', e => e.target.value && (location.hash =
 $('prev').addEventListener('click', () => { const i = INDEX.findIndex(e => e.date === $('datePick').value); if (INDEX[i + 1]) location.hash = INDEX[i + 1].date; });
 $('next').addEventListener('click', () => { const i = INDEX.findIndex(e => e.date === $('datePick').value); if (i > 0) location.hash = INDEX[i - 1].date; });
 window.addEventListener('hashchange', route);
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+
+// 홈 화면 추가 안내. Android 등은 설치 버튼, iOS Safari 는 공유 메뉴 안내. 카톡 등 인앱 브라우저는 설치가 안 되므로 생략.
+{
+  const installed = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const inApp = /KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(navigator.userAgent);
+  const hint = msg => { $('a2hsMsg').textContent = msg; $('a2hs').classList.replace('hidden', 'flex'); localStorage.setItem('a2hs', '1'); };
+  $('a2hsX').addEventListener('click', () => $('a2hs').classList.replace('flex', 'hidden'));
+  if (!installed && !inApp && matchMedia('(pointer: coarse)').matches && !localStorage.getItem('a2hs')) {
+    let ask;
+    addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; $('a2hsGo').classList.remove('hidden'); hint('홈 화면에 추가해 앱처럼 보세요.'); });
+    $('a2hsGo').addEventListener('click', () => { ask?.prompt(); $('a2hs').classList.replace('flex', 'hidden'); });
+    if (ios) hint('공유 → "홈 화면에 추가"로 앱처럼 보세요.');
+  }
+}
 
 fetch('news/index.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
   INDEX = list.sort((a, b) => b.date.localeCompare(a.date)); // 최신순

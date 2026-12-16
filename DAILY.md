@@ -58,4 +58,4 @@ node scripts/check.mjs
 ```
 - 실패하면 지적된 곳을 고치고 다시 검사한다. 통과하지 못하면 push하지 말고, 무엇이 실패했는지 남기고 끝낸다.
 - 통과하면 `news/` 두 파일만 커밋한다. 메시지: `news: <오늘>`. 그다음 `main`에 push한다.
-- 다른 파일(index.html, 스크립트, 워크플로)은 건드리지 않는다.
+- 다른 파일(index.html, sw.js, manifest.webmanifest, offline.html, icons/, 스크립트, 워크플로)은 건드리지 않는다. 새 카드는 이 파일들을 고치지 않아도 사이트와 앱에 자동으로 나온다.
