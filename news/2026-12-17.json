@@ -8,19 +8,19 @@
         {
           "step": "ISSUE",
           "headline": "코픽스 3.74%\n2년 11개월 만에 최고",
-          "body": "대출 이자 알림 문자를 열기가 겁나는 요즘, 기분 탓이 아닙니다. 11월 신규취급액 기준 코픽스가 연 3.74%로 석 달 새 0.56%p 뛰며 2023년 12월 이후 가장 높아졌습니다. 은행들은 12월 16일부터 이를 변동금리 주담대에 반영했고, 우리은행 6개월 변동금리는 5.25~6.45%가 됐습니다.",
+          "body": "대출 이자 알림 문자를 열기가 겁나는 요즘, 기분 탓이 아닙니다.\n\n11월 신규취급액 기준 코픽스가 연 3.74%로 석 달 새 0.56%p 뛰었습니다. 2023년 12월 이후 가장 높은 수준입니다.\n\n은행들은 12월 16일부터 이를 변동금리 주담대에 반영했고, 우리은행 6개월 변동금리는 5.25~6.45%가 됐습니다.",
           "svg": "<line x1=\"50\" y1=\"250\" x2=\"350\" y2=\"250\" stroke=\"INK\" stroke-width=\"3\"/><rect x=\"75\" y=\"138\" width=\"60\" height=\"112\" fill=\"INK\"/><text x=\"105\" y=\"128\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"INK\">3.18</text><text x=\"105\" y=\"278\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"INK\">8월</text><rect x=\"170\" y=\"94\" width=\"60\" height=\"156\" fill=\"INK\"/><text x=\"200\" y=\"84\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"INK\">3.62</text><text x=\"200\" y=\"278\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"INK\">10월</text><rect x=\"265\" y=\"62\" width=\"60\" height=\"188\" fill=\"UP\"/><text x=\"295\" y=\"52\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"900\" fill=\"UP\">3.74</text><text x=\"295\" y=\"278\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"INK\">11월</text>"
         },
         {
           "step": "WHY",
           "headline": "변동금리가 더 비싼\n거꾸로 된 시장",
-          "body": "보통은 변동형이 더 싸지만, 지금은 고정형(연 4.27~6.24%)보다 하단 0.20%p, 상단 0.27%p 더 높습니다. 11월 기준금리 인상에 연말 예금 유치 경쟁까지 겹쳐 은행이 돈을 구하는 비용(코픽스)이 올랐기 때문입니다. 이 효과가 아직 다 반영되지 않아, 내년 1월 발표될 12월 코픽스도 더 오를 수 있습니다.",
+          "body": "보통은 변동형이 더 싸지만, 지금은 고정형(연 4.27~6.24%)보다 하단 0.20%p, 상단 0.27%p 더 높습니다.\n\n이유는 은행의 돈값(코픽스)이 올랐기 때문입니다. 11월 기준금리 인상에 연말 예금 유치 경쟁까지 겹쳤습니다.\n\n이 효과가 아직 다 반영되지 않아, 12월 코픽스도 더 오를 수 있습니다.",
           "svg": "<text x=\"40\" y=\"95\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">변동</text><line x1=\"100\" y1=\"88\" x2=\"360\" y2=\"88\" stroke=\"MUTED\" stroke-width=\"2\"/><rect x=\"150\" y=\"72\" width=\"210\" height=\"32\" fill=\"UP\"/><text x=\"150\" y=\"130\" font-size=\"15\" font-weight=\"700\" fill=\"UP\">4.47</text><text x=\"360\" y=\"130\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"UP\">6.51%</text><text x=\"40\" y=\"205\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">고정</text><line x1=\"100\" y1=\"198\" x2=\"360\" y2=\"198\" stroke=\"MUTED\" stroke-width=\"2\"/><rect x=\"130\" y=\"182\" width=\"200\" height=\"32\" fill=\"INK\"/><text x=\"130\" y=\"240\" font-size=\"15\" font-weight=\"700\" fill=\"INK\">4.27</text><text x=\"330\" y=\"240\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"INK\">6.24%</text>"
         },
         {
           "step": "TOGETHER",
           "headline": "금리는 못 바꿔도\n대응은 바꿀 수 있다",
-          "body": "새로 대출받는다면 고정형·혼합형을 꼭 나란히 비교하고, 기존 변동금리 대출자는 다음 금리 재산정일을 확인해 두세요. 갈아타기 전에는 중도상환수수료까지 계산하고, 여유 자금이 있다면 원금 일부 상환이 가장 확실한 절감입니다. 금리의 방향은 못 정해도 준비는 지금 할 수 있어요. 함께 버텨봐요.",
+          "body": "• 새로 대출받는다면 고정형·혼합형과 꼭 비교하기\n• 기존 변동금리라면 다음 재산정일 확인하기\n• 갈아타기 전 중도상환수수료까지 계산하기\n• 여유 자금이 있다면 원금 일부 상환하기\n\n금리의 방향은 못 정해도 준비는 지금 할 수 있어요. 함께 버텨봐요.",
           "svg": "<g font-size=\"20\" font-weight=\"800\" fill=\"INK\"><rect x=\"50\" y=\"40\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 53 L62 60 L74 44\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"61\">고정 vs 변동 비교</text><rect x=\"50\" y=\"100\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 113 L62 120 L74 104\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"121\">재산정일 확인</text><rect x=\"50\" y=\"160\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 173 L62 180 L74 164\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"181\">중도상환수수료 계산</text><rect x=\"50\" y=\"220\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 233 L62 240 L74 224\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"241\">원금 일부 상환</text></g>"
         }
       ]
@@ -32,19 +32,19 @@
         {
           "step": "ISSUE",
           "headline": "다우 5일 연속 하락\n3대 지수 동반 약세",
-          "body": "아침마다 확인하는 미국장 결과, 요즘 파랗죠? 12월 15일(현지) 다우지수는 1.62% 내린 47,713.51로 5거래일 연속 하락했고, S&P500(-1.30%)과 나스닥(-0.87%)도 함께 떨어졌습니다. 시장 불안을 보여주는 변동성지수(VIX)는 24.79로 올랐습니다.",
+          "body": "아침마다 확인하는 미국장 결과, 요즘 파랗죠?\n\n12월 15일(현지) 다우지수는 1.62% 내린 47,713.51로 5거래일 연속 하락했습니다. S&P500(-1.30%)과 나스닥(-0.87%)도 함께 떨어졌습니다.\n\n시장 불안을 보여주는 변동성지수(VIX)는 24.79로 올랐습니다.",
           "svg": "<line x1=\"40\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"INK\" stroke-width=\"3\"/><g font-weight=\"800\" text-anchor=\"middle\" fill=\"INK\"><rect x=\"65\" y=\"60\" width=\"70\" height=\"162\" fill=\"DOWN\"/><text x=\"100\" y=\"45\" font-size=\"16\">다우</text><text x=\"100\" y=\"250\" font-size=\"22\" fill=\"DOWN\">-1.62%</text><rect x=\"165\" y=\"60\" width=\"70\" height=\"130\" fill=\"INK\"/><text x=\"200\" y=\"45\" font-size=\"16\">S&amp;P500</text><text x=\"200\" y=\"218\" font-size=\"22\">-1.30%</text><rect x=\"265\" y=\"60\" width=\"70\" height=\"87\" fill=\"INK\"/><text x=\"300\" y=\"45\" font-size=\"16\">나스닥</text><text x=\"300\" y=\"175\" font-size=\"22\">-0.87%</text></g>"
         },
         {
           "step": "WHY",
           "headline": "좋은 실적에도\n불안한 이유",
-          "body": "오라클은 호실적에 9.89% 올랐지만, AI 대표주 엔비디아는 3.56% 내린 119.22달러로 연중 최저를 찍었습니다. 시장이 'AI에 쏟은 돈만큼 벌 수 있나'를 의심하기 시작한 데다, 도매물가(PPI)가 예상보다 높게 나와 연준의 추가 금리 인상 우려까지 겹쳤습니다.",
+          "body": "오라클은 호실적에 9.89% 올랐지만, AI 대표주 엔비디아는 3.56% 내린 119.22달러로 연중 최저를 찍었습니다.\n\n시장이 'AI에 쏟은 돈만큼 벌 수 있나'를 의심하기 시작했습니다.\n\n여기에 도매물가(PPI)가 예상보다 높게 나와 연준의 추가 금리 인상 우려까지 겹쳤습니다.",
           "svg": "<g font-weight=\"900\" text-anchor=\"middle\"><rect x=\"40\" y=\"50\" width=\"150\" height=\"200\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><text x=\"115\" y=\"90\" font-size=\"18\" fill=\"INK\">ORACLE</text><text x=\"115\" y=\"160\" font-size=\"40\" fill=\"UP\">+9.89</text><path d=\"M95 205 L115 180 L135 205\" fill=\"none\" stroke=\"UP\" stroke-width=\"6\"/><rect x=\"210\" y=\"50\" width=\"150\" height=\"200\" fill=\"INK\"/><text x=\"285\" y=\"90\" font-size=\"18\" fill=\"PAPER\">NVIDIA</text><text x=\"285\" y=\"160\" font-size=\"40\" fill=\"PAPER\">-3.56</text><path d=\"M265 180 L285 205 L305 180\" fill=\"none\" stroke=\"PAPER\" stroke-width=\"6\"/><text x=\"285\" y=\"238\" font-size=\"13\" fill=\"PAPER\">연중 최저 $119.22</text></g>"
         },
         {
           "step": "TOGETHER",
           "headline": "흔들리는 장,\n같이 공부하며 버텨요",
-          "body": "한 번에 사고팔기보다 분할매수로 타이밍 부담을 줄이고, 계좌가 AI·반도체 한 테마에 쏠려 있지 않은지 점검하세요. 다음 실적 발표와 미국 물가 지표 일정도 미리 확인해 두면 좋습니다. 하락장은 내 투자 원칙을 다시 점검할 기회이기도 해요. 매일 한 장씩, 함께 준비해요.",
+          "body": "• 한 번에 말고 나눠서 사는 분할매수\n• AI·반도체 한 테마에 쏠렸는지 비중 점검\n• 다음 실적 발표와 미국 물가 지표 일정 확인\n\n하락장은 내 투자 원칙을 다시 점검할 기회이기도 해요. 매일 한 장씩, 함께 준비해요.",
           "svg": "<circle cx=\"200\" cy=\"150\" r=\"95\" fill=\"none\" stroke=\"INK\" stroke-width=\"40\" stroke-dasharray=\"180 418\"/><circle cx=\"200\" cy=\"150\" r=\"95\" fill=\"none\" stroke=\"ACC\" stroke-width=\"40\" stroke-dasharray=\"120 478\" stroke-dashoffset=\"-185\"/><circle cx=\"200\" cy=\"150\" r=\"95\" fill=\"none\" stroke=\"MUTED\" stroke-width=\"40\" stroke-dasharray=\"100 498\" stroke-dashoffset=\"-310\"/><text x=\"200\" y=\"160\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"900\" fill=\"INK\">비중 점검</text>"
         }
       ]
