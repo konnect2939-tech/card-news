@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘의 금융 카드뉴스</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&display=swap">
+  <style>
+    .card .overlay { opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; pointer-events: none; }
+    .card:hover .overlay, .card:focus-visible .overlay, .card.open .overlay { opacity: 1; transform: none; pointer-events: auto; }
+  </style>
+</head>
+<body class="min-h-screen transition-colors">
+  <header id="hdr">
+    <div class="max-w-6xl mx-auto px-5 py-6 flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-xs font-bold tracking-[0.3em] opacity-70">DAILY FINANCE CARD</p>
+        <h1 class="text-4xl md:text-5xl font-black tracking-tight mt-1">오늘의 카드뉴스</h1>
+        <p id="styleName" class="text-xs mt-2 opacity-70"></p>
+      </div>
+      <div class="flex items-center gap-2 text-sm font-bold">
+        <button id="prev" class="px-3 py-2 border border-current disabled:opacity-30" aria-label="이전 날짜">◀</button>
+        <label class="sr-only" for="datePick">날짜 선택</label>
+        <input id="datePick" type="date" class="px-3 py-2 border border-current bg-transparent">
+        <button id="next" class="px-3 py-2 border border-current disabled:opacity-30" aria-label="다음 날짜">▶</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="max-w-6xl mx-auto px-5"></main>
+
+  <section class="max-w-6xl mx-auto px-5 mt-16">
+    <h2 class="text-lg font-black border-b border-current pb-2">지난 카드뉴스</h2>
+    <ul id="board"></ul>
+  </section>
+
+  <footer class="mt-16 border-t border-current">
+    <div class="max-w-6xl mx-auto px-5 py-6 text-xs leading-relaxed">
+      <p class="font-bold mb-2">SOURCES</p>
+      <ul id="sources" class="space-y-1"></ul>
+      <p class="mt-4 opacity-60">이 카드뉴스는 금융 공부를 위한 정보이며 투자 권유가 아닙니다. 매일 아침 AI가 뉴스를 찾아 자동으로 만듭니다. 정확한 수치는 출처 기사에서 확인하세요.</p>
+    </div>
+  </footer>
+
+<script>
+// 요일별 스타일(index.md). 인덱스 = Date.getUTCDay() (0=일).
+// colors 키는 news/*.json SVG 안의 자리표시자(INK, PAPER, ACC, UP, DOWN, MUTED)와 1:1로 대응한다.
+const THEMES = [
+  { name: '일요일 · 노션 스타일', font: 'Pretendard, ui-sans-serif, system-ui',
+    page: 'bg-white text-[#37352f]', hdr: 'border-b border-[#e9e9e7]',
+    card: 'bg-white border border-[#e9e9e7] rounded-md hover:bg-[#fbfbfa]', meta: 'text-[#9b9a97] font-medium tracking-normal',
+    headline: 'font-bold border-t border-[#e9e9e7] bg-inherit', overlay: 'bg-[#f7f6f3] text-[#37352f] border-l-4 border-[#2383e2] rounded-md',
+    tag: 'rounded px-2 py-0.5 bg-[#e9e9e7] text-[#37352f]', row: 'hover:bg-[#f7f6f3]',
+    colors: { INK: '#37352f', PAPER: '#ffffff', ACC: '#2383e2', UP: '#e03e3e', DOWN: '#2383e2', MUTED: '#e9e9e7' } },
+  { name: '월요일 · TED 스타일', font: 'Pretendard, system-ui',
+    page: 'bg-black text-white [color-scheme:dark]', hdr: 'border-b-4 border-[#E62B1E]',
+    card: 'bg-neutral-950 border border-neutral-800', meta: 'text-[#E62B1E] font-black tracking-[0.2em]',
+    headline: 'font-black bg-black border-t-4 border-[#E62B1E] text-white', overlay: 'bg-[#E62B1E] text-white',
+    tag: 'bg-[#E62B1E] text-white px-2 py-1 font-black', row: 'hover:bg-neutral-900',
+    colors: { INK: '#ffffff', PAPER: '#000000', ACC: '#E62B1E', UP: '#ff4d4d', DOWN: '#5b8cff', MUTED: '#444444' } },
+  { name: '화요일 · 키노트 스타일', font: 'Pretendard, -apple-system, system-ui',
+    page: 'bg-gradient-to-b from-neutral-900 to-black text-[#f5f5f7] [color-scheme:dark]', hdr: '',
+    card: 'bg-neutral-900/80 ring-1 ring-white/10 rounded-3xl', meta: 'text-neutral-400 font-medium tracking-widest',
+    headline: 'font-semibold tracking-tight bg-transparent', overlay: 'bg-black/90 backdrop-blur text-[#f5f5f7] rounded-3xl',
+    tag: 'rounded-full px-3 py-1 bg-white/10 text-[#2997ff] font-semibold', row: 'hover:bg-white/5',
+    colors: { INK: '#f5f5f7', PAPER: '#111111', ACC: '#2997ff', UP: '#ff6b6b', DOWN: '#2997ff', MUTED: '#3a3a3c' } },
+  { name: '수요일 · 에어비앤비 스타일', font: 'Pretendard, system-ui',
+    page: 'bg-white text-[#222222]', hdr: 'border-b border-neutral-200',
+    card: 'bg-white rounded-2xl shadow-[0_6px_20px_rgba(0,0,0,0.12)]', meta: 'text-[#717171] font-semibold tracking-normal',
+    headline: 'font-bold bg-white', overlay: 'bg-white/95 text-[#222222] rounded-2xl',
+    tag: 'rounded-full px-3 py-1 bg-[#FF385C] text-white font-bold', row: 'hover:bg-neutral-50',
+    colors: { INK: '#222222', PAPER: '#ffffff', ACC: '#FF385C', UP: '#FF385C', DOWN: '#1f6feb', MUTED: '#dddddd' } },
+  { name: '목요일 · 무신사 스타일', font: 'Pretendard, system-ui',
+    page: 'bg-white text-black', hdr: 'border-b-2 border-black',
+    card: 'bg-white border-2 border-black', meta: 'font-black tracking-[0.2em]',
+    headline: 'font-black bg-white border-t-2 border-black', overlay: 'bg-black text-white',
+    tag: 'bg-black text-white px-2 py-1 font-black tracking-[0.25em]', row: 'hover:bg-neutral-100',
+    colors: { INK: '#000000', PAPER: '#ffffff', ACC: '#E60012', UP: '#E60012', DOWN: '#0050FF', MUTED: '#cccccc' } },
+  { name: '금요일 · 70년대 뉴욕신문 삽화 스타일', font: '"Noto Serif KR", Georgia, serif',
+    page: 'bg-[#f1e9d6] text-[#1b1b1b]', hdr: 'border-b-4 border-double border-[#1b1b1b]',
+    card: 'bg-[#f7f0de] border border-[#1b1b1b] shadow-[4px_4px_0_#1b1b1b]', meta: 'italic tracking-widest',
+    headline: 'font-black bg-[#f7f0de] border-t-4 border-double border-[#1b1b1b]', overlay: 'bg-[#1b1b1b] text-[#f1e9d6]',
+    tag: 'border border-[#1b1b1b] px-2 py-0.5 italic', row: 'hover:bg-[#e8dec6]',
+    colors: { INK: '#1b1b1b', PAPER: '#f7f0de', ACC: '#8b1e1e', UP: '#8b1e1e', DOWN: '#1f3a5f', MUTED: '#b8ab8c' } },
+  { name: '토요일 · 도트 게임 스타일', font: 'Galmuri11, monospace', pixel: true,
+    page: 'bg-[#e8f0d8] text-[#1d2b1d]', hdr: 'border-b-4 border-[#1d2b1d]',
+    card: 'bg-white border-4 border-[#1d2b1d] shadow-[6px_6px_0_#1d2b1d]', meta: 'tracking-normal',
+    headline: 'bg-white border-t-4 border-[#1d2b1d] after:content-["▼"] after:absolute after:right-4 after:bottom-3 after:text-xs after:animate-pulse', overlay: 'bg-[#1d2b1d] text-[#e8f0d8]',
+    tag: 'bg-[#e3350d] text-white px-2 py-1 border-2 border-[#1d2b1d]', row: 'hover:bg-[#d4e2bc]',
+    colors: { INK: '#1d2b1d', PAPER: '#ffffff', ACC: '#e3350d', UP: '#e3350d', DOWN: '#3b5ba7', MUTED: '#9bbc0f' } },
+];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const themeOf = date => THEMES[new Date(date + 'T12:00:00Z').getUTCDay()];
+const WEEK = ['일', '월', '화', '수', '목', '금', '토'];
+let INDEX = [];
+
+// SVG는 AI가 만든 데이터이므로 스크립트·링크·이벤트 속성을 지우고 넣는다.
+function safeSvg(src, theme) {
+  const body = src.replace(/\b(INK|PAPER|ACC|UP|DOWN|MUTED)\b/g, k => theme.colors[k]);
+  const doc = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">${body}</svg>`, 'image/svg+xml');
+  if (doc.querySelector('parsererror')) return null;
+  doc.querySelectorAll('script,foreignObject,image,use,a,iframe,style').forEach(n => n.remove());
+  doc.querySelectorAll('*').forEach(el => [...el.attributes].forEach(a => {
+    if (/^on|href$|^style$/i.test(a.name)) el.removeAttribute(a.name);
+  }));
+  const svg = document.importNode(doc.documentElement, true);
+  svg.setAttribute('class', 'w-full px-4 mt-2');
+  svg.setAttribute('aria-hidden', 'true');
+  if (theme.pixel) svg.setAttribute('shape-rendering', 'crispEdges');
+  return svg;
+}
+
+function applyTheme(t) {
+  document.body.className = `min-h-screen transition-colors ${t.page}`;
+  document.body.style.fontFamily = t.font;
+  $('hdr').className = t.hdr;
+  $('styleName').textContent = t.name;
+}
+
+function render(news) {
+  const t = themeOf(news.date);
+  applyTheme(t);
+  $('app').innerHTML = news.topics.map((topic, ti) => `
+    <section class="pt-12">
+      <div class="flex items-baseline gap-4 border-b border-current pb-3 mb-6">
+        <span class="text-xs ${t.tag}">${esc(topic.tag)}</span>
+        <h2 class="text-xl md:text-2xl font-black tracking-tight">${esc(topic.title)}</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        ${topic.cards.map((c, ci) => `
+          <article class="card relative aspect-[4/5] overflow-hidden cursor-pointer outline-none focus-visible:ring-4 focus-visible:ring-current ${t.card}"
+                   tabindex="0" aria-label="${esc(c.step)}: ${esc(c.headline.replace(/\n/g, ' '))}">
+            <div class="flex justify-between text-[11px] px-4 pt-4 ${t.meta}">
+              <span>${esc(c.step)}</span><span>${String(ci + 1).padStart(2, '0')} / ${String(topic.cards.length).padStart(2, '0')}</span>
+            </div>
+            <div data-svg="${ti}-${ci}"></div>
+            <h3 class="absolute bottom-0 left-0 right-0 p-5 text-2xl leading-tight whitespace-pre-line ${t.headline}">${esc(c.headline)}</h3>
+            <div class="overlay absolute inset-0 p-6 flex flex-col overflow-y-auto ${t.overlay}">
+              <span class="text-[11px] font-black tracking-[0.2em] opacity-70">${esc(c.step)}</span>
+              <p class="text-xl font-black leading-tight mt-2 whitespace-pre-line">${esc(c.headline)}</p>
+              <p class="text-[15px] leading-relaxed mt-4 opacity-90">${esc(c.body)}</p>
+            </div>
+          </article>`).join('')}
+      </div>
+    </section>`).join('');
+
+  news.topics.forEach((topic, ti) => topic.cards.forEach((c, ci) => {
+    const svg = safeSvg(c.svg, t);
+    if (svg) document.querySelector(`[data-svg="${ti}-${ci}"]`).replaceWith(svg);
+  }));
+
+  // 터치 기기에는 hover가 없으므로 탭/Enter로 본문을 연다.
+  document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('click', () => card.classList.toggle('open'));
+    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.classList.toggle('open'); } });
+  });
+
+  $('sources').innerHTML = news.sources.map(s =>
+    /^https:\/\//.test(s.url) ? `<li><a class="underline hover:no-underline" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a></li>` : '').join('');
+  renderBoard(t, news.date);
+}
+
+function renderBoard(t, current) {
+  $('board').innerHTML = INDEX.map(e => `
+    <li><a href="#${esc(e.date)}" class="flex flex-wrap gap-x-6 gap-y-1 py-3 px-2 border-b ${t.row} ${e.date === current ? 'font-black' : ''}" style="border-color: color-mix(in srgb, currentColor 20%, transparent)">
+      <span class="w-32 shrink-0">${esc(e.date)} (${WEEK[new Date(e.date + 'T12:00:00Z').getUTCDay()]})</span>
+      <span class="flex-1 min-w-0">${e.titles.map(esc).join(' &nbsp;·&nbsp; ')}</span>
+    </a></li>`).join('');
+}
+
+async function show(date) {
+  const pos = INDEX.findIndex(e => e.date === date);
+  $('datePick').value = date;
+  $('prev').disabled = pos === -1 || pos === INDEX.length - 1;
+  $('next').disabled = pos <= 0;
+  if (pos === -1) {
+    applyTheme(themeOf(date));
+    $('app').innerHTML = `<p class="py-24 text-center text-lg font-bold">${esc(date)}에는 카드뉴스가 없습니다.</p>`;
+    $('sources').innerHTML = '';
+    renderBoard(themeOf(date), date);
+    return;
+  }
+  const res = await fetch(`news/${date}.json`);
+  if (!res.ok) { $('app').innerHTML = '<p class="py-24 text-center">불러오지 못했습니다.</p>'; return; }
+  render(await res.json());
+}
+
+const route = () => show(/^#\d{4}-\d{2}-\d{2}$/.test(location.hash) ? location.hash.slice(1) : INDEX[0].date);
+$('datePick').addEventListener('change', e => e.target.value && (location.hash = e.target.value));
+$('prev').addEventListener('click', () => { const i = INDEX.findIndex(e => e.date === $('datePick').value); if (INDEX[i + 1]) location.hash = INDEX[i + 1].date; });
+$('next').addEventListener('click', () => { const i = INDEX.findIndex(e => e.date === $('datePick').value); if (i > 0) location.hash = INDEX[i - 1].date; });
+window.addEventListener('hashchange', route);
+
+fetch('news/index.json').then(r => r.json()).then(list => {
+  INDEX = list.sort((a, b) => b.date.localeCompare(a.date)); // 최신순
+  $('datePick').min = INDEX.at(-1).date;
+  $('datePick').max = INDEX[0].date;
+  route();
+});
+</script>
+</body>
+</html>
