@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 매일 업데이트되는 금융 카드뉴스 사이트. 목표는 독자가 매일 카드뉴스를 보며 금융문맹에서 벗어나는 것. 요구사항 원문은 `index.md`.
 
-빌드 단계 없는 정적 사이트(GitHub Pages, https://konnect2939-tech.github.io/card-news/). 매일 09:00 KST Claude Code 예약 작업이 `DAILY.md` 지침대로 그날 카드뉴스 JSON을 만들어 `main`에 push하고, GitHub Actions가 배포한다. Claude API 키는 쓰지 않는다.
+빌드 단계 없는 정적 사이트(GitHub Pages, https://konnect2939-tech.github.io/card-news/). 매일 09:00 KST Claude Code 예약 작업이 `DAILY.md` 지침대로 그날 카드뉴스 JSON을 만들어 `main`에 push하고, GitHub Actions가 배포한다. Claude API 키는 쓰지 않는다. 예약 작업: https://claude.ai/code/routines/trig_01HE7A5iq2fdJLG62YDPCKTj (모델 claude-haiku-5-5, 커넥터 없음).
 
 ## 콘텐츠 규칙
 
