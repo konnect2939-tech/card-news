@@ -17,6 +17,7 @@
 - `main` 에 push하면 GitHub Actions(`.github/workflows/deploy.yml`)가 검사 후 배포한다. 생성은 Actions가 아니라 예약 작업이 한다.
 - 휴대폰 홈 화면에 설치할 수 있는 PWA다 (아래 5절).
 - **쓰지 않는 것 (사용자 결정, 2026-12-17):** Claude API 키, Supabase, 로그인·DB·서버 함수, 결제, 푸시 알림. 추가하지 않는다.
+- **방문자 수:** GoatCounter 스크립트 한 줄(`index.html` head). 결과는 https://konnect2939.goatcounter.com 에서만 보고 화면에는 표시하지 않는다 (사용자 결정, 2026-12-17).
 
 ## 2. 콘텐츠 규칙
 
