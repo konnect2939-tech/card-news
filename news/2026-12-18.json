@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-18",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "입주 전망 10p 급락, 잔금 대출이 발목",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "입주 앞두고 잔금\n걱정이 커졌다",
+          "body": "집이 다 지어져도 잔금 대출이 막히면 입주는 어려워집니다.\n\n주택산업연구원이 12월 10일 발표한 전국 아파트 입주전망지수는 75.3으로, 한 달 새 10.0p 떨어졌습니다. 5월 이후 가장 낮은 수준입니다.\n\n수도권은 89.6에서 74.7로, 광역시는 91.6에서 66.6으로 내려앉았습니다.\n\n잔금 대출을 제때 받지 못하면 입주 일정 자체가 흔들릴 수 있다는 뜻입니다.",
+          "svg": "<line x1=\"50\" y1=\"250\" x2=\"350\" y2=\"250\" stroke=\"INK\" stroke-width=\"3\"/><rect x=\"75\" y=\"53\" width=\"44\" height=\"197\" fill=\"MUTED\"/><text x=\"97\" y=\"43\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">89.6</text><rect x=\"125\" y=\"86\" width=\"44\" height=\"164\" fill=\"DOWN\"/><text x=\"147\" y=\"76\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"DOWN\">74.7</text><rect x=\"235\" y=\"48\" width=\"44\" height=\"202\" fill=\"MUTED\"/><text x=\"257\" y=\"38\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">91.6</text><rect x=\"285\" y=\"104\" width=\"44\" height=\"146\" fill=\"DOWN\"/><text x=\"307\" y=\"94\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"DOWN\">66.6</text><text x=\"122\" y=\"278\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">수도권</text><text x=\"282\" y=\"278\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"INK\">광역시</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "잔금 대출 금리\n14년 만에 최고",
+          "body": "주산연은 입주자들이 잔금을 마련하기 힘들어졌다고 분석했습니다. 주담대 금리가 14년 만에 가장 높은 수준으로 올랐기 때문입니다.\n\n여기에 한국은행이 기준금리를 더 올릴 수 있다는 전망까지 퍼졌습니다.\n\n강남3구에 이어 성동·강동 등 한강벨트 일부 아파트값도 떨어지면서, 집값 기대심리까지 위축됐습니다.\n\n그만큼 잔금을 치르는 일이 더 버거워졌습니다. 기준이 바뀌기 전에 미리 대비해야 하는 이유입니다.",
+          "svg": "<text x=\"60\" y=\"60\" font-size=\"22\" font-weight=\"800\" fill=\"INK\">주담대 금리</text><line x1=\"50\" y1=\"250\" x2=\"350\" y2=\"250\" stroke=\"MUTED\" stroke-width=\"3\"/><polyline points=\"70,215 150,190 230,160 310,95\" fill=\"none\" stroke=\"UP\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"330,70 296,92 320,112\" fill=\"UP\"/><text x=\"160\" y=\"115\" text-anchor=\"middle\" font-size=\"34\" font-weight=\"900\" fill=\"UP\">14년 만 최고</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "미리 점검하면\n부담을 줄일 수 있어요",
+          "body": "• 잔금 대출 한도와 금리를 은행에 미리 확인하기\n• 금리가 더 오를 때를 대비해 상환 계획 세우기\n• 중도상환수수료 조건도 함께 따져보기\n\n은행마다 한도와 금리가 달라서, 한 곳만 보고 정하지 않는 것이 안전합니다.\n\n상품마다 금리 방식과 상환 조건이 달라서, 숫자를 나란히 놓고 비교해 보는 것이 도움이 됩니다.\n\n입주 일정이 가까울수록 준비가 더 중요해요. 함께 차근차근 챙겨봐요.",
+          "svg": "<g transform=\"translate(45 0)\"><g font-size=\"22\" font-weight=\"800\" fill=\"INK\"><rect x=\"50\" y=\"67\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 80 L62 87 L74 71\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"88\">잔금 대출 한도 확인</text><rect x=\"50\" y=\"137\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 150 L62 157 L74 141\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"158\">은행별 금리 비교</text><rect x=\"50\" y=\"207\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><path d=\"M55 220 L62 227 L74 211\" fill=\"none\" stroke=\"ACC\" stroke-width=\"4\"/><text x=\"95\" y=\"228\">상환 계획 세우기</text></g></g>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "나스닥 4% 반등, AI 불안이 가라앉다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "나스닥 4.14% 급반등\n3대 지수 일제히 올라",
+          "body": "요즘 미국장 등락에 마음 졸이셨다면, 오늘 아침은 한숨 돌리셨을 거예요.\n\n12월 17일(현지) 뉴욕증시는 3대 지수가 나란히 올랐습니다. 나스닥은 4.14%, S&P500은 3.19%, 다우는 2.21% 상승했습니다.\n\n전날에 이어 이틀 연속 오른 흐름입니다.\n\n반등 폭은 나스닥이 가장 컸습니다. 직전까지 이어진 하락 흐름에 한숨 돌린 셈입니다. 오늘 장도 같은 흐름이 이어질지 지켜볼 만합니다.",
+          "svg": "<line x1=\"40\" y1=\"250\" x2=\"360\" y2=\"250\" stroke=\"INK\" stroke-width=\"3\"/><g font-weight=\"800\" text-anchor=\"middle\"><rect x=\"65\" y=\"162\" width=\"70\" height=\"88\" fill=\"UP\"/><text x=\"100\" y=\"150\" font-size=\"22\" fill=\"UP\">+2.21%</text><text x=\"100\" y=\"278\" font-size=\"18\" fill=\"INK\">다우</text><rect x=\"165\" y=\"122\" width=\"70\" height=\"128\" fill=\"UP\"/><text x=\"200\" y=\"110\" font-size=\"22\" fill=\"UP\">+3.19%</text><text x=\"200\" y=\"278\" font-size=\"18\" fill=\"INK\">S&amp;P500</text><rect x=\"265\" y=\"84\" width=\"70\" height=\"166\" fill=\"UP\"/><text x=\"300\" y=\"72\" font-size=\"22\" fill=\"UP\">+4.14%</text><text x=\"300\" y=\"278\" font-size=\"18\" fill=\"INK\">나스닥</text></g>"
+        },
+        {
+          "step": "WHY",
+          "headline": "AI 우려가 풀리며\n반도체가 반등",
+          "body": "엔비디아는 11.75% 급등한 137.77달러에 마감하며 나스닥 상승을 이끌었습니다. AMD, 브로드컴, 마이크론 등 반도체주도 함께 올랐습니다.\n\nAI 투자 성과에 대한 의심이 조금 가라앉고, 엔비디아 규제 우려도 완화됐다는 평가가 나왔습니다. AI 관련주가 지수의 방향을 좌우하는 상황이라는 뜻입니다.\n\n다만 하루의 반등이 곧 추세를 뜻하지는 않아서, 이 흐름은 차분히 지켜봐야 합니다.",
+          "svg": "<g font-weight=\"900\" text-anchor=\"middle\"><rect x=\"40\" y=\"50\" width=\"150\" height=\"200\" fill=\"none\" stroke=\"INK\" stroke-width=\"3\"/><text x=\"115\" y=\"92\" font-size=\"18\" fill=\"INK\">NVIDIA</text><text x=\"115\" y=\"160\" font-size=\"30\" fill=\"UP\">+11.75%</text><text x=\"115\" y=\"205\" font-size=\"18\" fill=\"INK\">137.77달러</text><rect x=\"210\" y=\"50\" width=\"150\" height=\"200\" fill=\"INK\"/><text x=\"285\" y=\"92\" font-size=\"18\" fill=\"PAPER\">반도체</text><text x=\"285\" y=\"160\" font-size=\"30\" fill=\"PAPER\">동반 상승</text><text x=\"285\" y=\"205\" font-size=\"16\" fill=\"PAPER\">AI 우려 완화</text></g>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "큰 하루에 들뜨지 않고\n원칙을 지켜요",
+          "body": "• 급등일에 서두르지 말고 미리 정한 계획대로 움직이기\n• AI·반도체 한 테마에 비중이 쏠려 있지 않은지 점검하기\n• 다음 주 발표될 미국 경제지표 일정 확인하기\n\n특정 종목의 등락에 따라 계획을 바꾸기보다, 기준을 먼저 세워두는 것이 좋습니다.\n\n흔들릴 때일수록 생각을 적어 두면 나중에 판단을 되돌아보기 쉽습니다.\n\n하루의 등락보다 내 원칙이 더 중요해요. 함께 차분히 준비해요.",
+          "svg": "<line x1=\"60\" y1=\"150\" x2=\"340\" y2=\"150\" stroke=\"MUTED\" stroke-width=\"4\"/><g text-anchor=\"middle\" font-weight=\"800\" fill=\"INK\"><text x=\"80\" y=\"105\" font-size=\"18\">원칙 점검</text><circle cx=\"80\" cy=\"150\" r=\"16\" fill=\"ACC\"/><text x=\"80\" y=\"156\" font-size=\"16\" font-weight=\"900\" fill=\"PAPER\">1</text><text x=\"200\" y=\"105\" font-size=\"18\">비중 점검</text><circle cx=\"200\" cy=\"150\" r=\"16\" fill=\"ACC\"/><text x=\"200\" y=\"156\" font-size=\"16\" font-weight=\"900\" fill=\"PAPER\">2</text><text x=\"320\" y=\"105\" font-size=\"18\">일정 확인</text><circle cx=\"320\" cy=\"150\" r=\"16\" fill=\"ACC\"/><text x=\"320\" y=\"156\" font-size=\"16\" font-weight=\"900\" fill=\"PAPER\">3</text><text x=\"200\" y=\"220\" font-size=\"24\" font-weight=\"900\">차분하게, 함께</text></g>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "12월 아파트 입주전망 7개월 만에 최저… 인천·부산 입주물량 쏠림 (아주경제)",
+      "url": "https://www.ajunews.com/view/20261210093517988"
+    },
+    {
+      "name": "전국 아파트 입주전망 7개월 만에 최저…서울도 1년 만에 90선 붕괴 (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261210n13102"
+    },
+    {
+      "name": "금리 공포에 입주전망 '뚝'…12월 지수 10p 급락 (파이낸셜뉴스)",
+      "url": "https://www.fnnews.com/news/202612091704258194"
+    },
+    {
+      "name": "[뉴욕증시 마감] AI 투자심리 회복에 일제히 상승…나스닥 4.14%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261218072028815"
+    },
+    {
+      "name": "[속보] 뉴욕증시 상승···나스닥 4.14%↑ (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261218n03081"
+    },
+    {
+      "name": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1% 상승 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499752"
+    },
+    {
+      "name": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑ (신아일보)",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096579"
+    },
+    {
+      "name": "미국증시 나스닥 4.14% 급등…엔비디아 규제 우려 완화, AI주 반등 (톱스타뉴스)",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303544"
+    }
+  ]
+}
