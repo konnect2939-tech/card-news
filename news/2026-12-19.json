@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-19",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "토허제 재지정, 전세는 더 좁아진다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "전세 매물이 줄까 걱정\n갭투자는 막혔다",
+          "body": "전세로 살고 계신 분이라면 다음 계약이 더 걱정되실 수 있습니다.\n\n12월 18일 정부는 서울 전역과 경기 12곳의 토지거래허가구역을 다시 지정했습니다. 적용 기간은 2027년 1월 1일부터 6월 30일까지입니다.\n\n전세를 끼고 집을 사는 갭투자는 사실상 막혔습니다. 매수자는 취득 후 4개월 안에 입주하고 2년간 실거주해야 합니다.",
+          "svg": "<rect x='40' y='50' width='320' height='100' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='92' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>서울 전역·경기 12곳</text><text x='200' y='128' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>토지거래허가구역 재지정</text><text x='200' y='200' text-anchor='middle' font-size='40' font-weight='900' fill='DOWN'>갭투자 차단</text><line x1='100' y1='230' x2='300' y2='230' stroke='MUTED' stroke-width='3'/><text x='200' y='264' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>실거주 2년 의무</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "집값은 누르고 싶은데\n전세는 불안하다",
+          "body": "정부는 집값이 다시 튀지 않도록 갭투자를 막았습니다.\n\n그런데 실거주 의무가 붙으면서, 전·월세로 나오는 집이 줄 수 있다는 우려가 나옵니다. 부동산원 전세수급지수가 크게 오른 것도 이 불안을 보여줍니다.\n\n국토교통부 장관은 전월세 우려가 있다며 연내 추가 대책을 예고했습니다. 규제와 공급 사이에서 고민이 이어지는 이유입니다.",
+          "svg": "<line x1='80' y1='165' x2='320' y2='115' stroke='INK' stroke-width='8' stroke-linecap='round'/><polygon points='180,250 220,250 200,140' fill='ACC'/><line x1='80' y1='165' x2='90' y2='190' stroke='INK' stroke-width='3'/><rect x='30' y='190' width='120' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='90' y='222' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>규제 강화</text><line x1='320' y1='115' x2='310' y2='115' stroke='INK' stroke-width='3'/><rect x='250' y='65' width='120' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='310' y='97' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>전세 공급</text><text x='200' y='278' text-anchor='middle' font-size='20' font-weight='900' fill='MUTED'>균형을 찾는 중</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "정부 전세임대 계획을\n미리 확인해 두세요",
+          "body": "• 2030년까지 총 19만 1천호 공급 계획 확인하기\n• 수도권에 10만 8천호 이상 집중 배정된다는 점 보기\n• 청년이라면 새로 도입된 청년 보편형 전세임대 살펴보기\n\n지역과 자격 조건에 따라 신청 가능 여부가 달라서, 공고를 직접 보고 판단하는 것이 안전합니다.\n\n계약이 불안할수록 정보를 먼저 챙기면 마음이 한결 가벼워집니다. 함께 차근차근 준비해요.",
+          "svg": "<g transform='translate(20 0)'><g font-size='20' font-weight='800' fill='INK'><rect x='50' y='60' width='26' height='26' fill='none' stroke='INK' stroke-width='3'/><path d='M55 73 L62 80 L74 64' fill='none' stroke='ACC' stroke-width='4'/><text x='95' y='82'>전세임대 확대</text><rect x='50' y='122' width='26' height='26' fill='none' stroke='INK' stroke-width='3'/><path d='M55 135 L62 142 L74 126' fill='none' stroke='ACC' stroke-width='4'/><text x='95' y='144'>수도권 10만 8천호</text><rect x='50' y='184' width='26' height='26' fill='none' stroke='INK' stroke-width='3'/><path d='M55 197 L62 204 L74 188' fill='none' stroke='ACC' stroke-width='4'/><text x='95' y='206'>청년 보편형 신설</text></g></g><text x='200' y='262' text-anchor='middle' font-size='22' font-weight='900' fill='MUTED'>함께 살펴봐요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "나스닥 1.92% 상승, 사흘째 랠리",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "사흘째 오른 뉴욕증시\n나스닥 1.92% 상승",
+          "body": "연말 장에 기대가 살아난 하루였습니다.\n\n12월 18일(현지) 뉴욕증시에서 나스닥은 1.92% 오른 24,888.18포인트로 마감했습니다. 다우는 1.23% 오른 49,574.63으로 끝났습니다.\n\n전날 4.14% 급등한 데 이어 사흘째 상승입니다. 큰 폭의 반등 뒤라 흐름이 이어질지 지켜볼 만합니다.",
+          "svg": "<line x1='70' y1='250' x2='330' y2='250' stroke='INK' stroke-width='3'/><g font-weight='800' text-anchor='middle'><rect x='100' y='176' width='70' height='74' fill='UP'/><text x='135' y='162' font-size='24' fill='UP'>+1.23%</text><text x='135' y='280' font-size='20' fill='INK'>다우</text><rect x='230' y='135' width='70' height='115' fill='UP'/><text x='265' y='121' font-size='24' fill='UP'>+1.92%</text><text x='265' y='280' font-size='20' fill='INK'>나스닥</text></g>"
+        },
+        {
+          "step": "WHY",
+          "headline": "미중 반도체 갈등 완화\n기대에 기술주 강세",
+          "body": "시장에서는 미중 반도체 갈등이 누그러질 수 있다는 기대가 상승을 이끈 것으로 분석했습니다. 여기에 양호한 소비심리 지표도 힘을 보탰습니다.\n\n다만 반도체주는 전날 급등한 뒤 마이크론 실적 발표 이후 숨을 고르는 모습이었습니다.\n\n하루 흐름만으로 추세를 단정하기는 어렵습니다. 큰 움직임일수록 차분히 지켜보는 것이 중요합니다.",
+          "svg": "<g text-anchor='middle' font-weight='900' fill='INK'><rect x='40' y='80' width='150' height='120' fill='none' stroke='INK' stroke-width='3'/><text x='115' y='130' font-size='24'>미중 갈등</text><text x='115' y='168' font-size='24'>완화 기대</text><text x='200' y='170' font-size='44' fill='ACC'>+</text><rect x='210' y='80' width='150' height='120' fill='INK'/><text x='285' y='130' font-size='24' fill='PAPER'>소비심리</text><text x='285' y='168' font-size='24' fill='PAPER'>양호</text><text x='200' y='250' font-size='22' fill='MUTED'>반도체·기술주 강세</text></g>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "오르는 날일수록\n원칙을 떠올려요",
+          "body": "• 상승일에 서두르지 말고 미리 정한 기준으로 판단하기\n• 반도체 등 한 테마에 비중이 쏠려 있지 않은지 점검하기\n• 미국 경제지표 발표 일정을 미리 확인하기\n\n특정 종목의 등락에 따라 계획을 바꾸기보다 기준을 먼저 세워두는 것이 좋습니다.\n\n하루의 상승에 들뜨기보다 내 원칙을 지키는 것이 중요해요. 함께 차분하게 준비해요.",
+          "svg": "<rect x='90' y='50' width='220' height='150' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='100' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>나만의 기준</text><path d='M160 135 L190 165 L245 110' fill='none' stroke='ACC' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/><text x='200' y='240' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>하루 등락보다 원칙</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "서울·경기 토허제 연장…전세난에 10억 이하 아파트 수요 쏠리나 (뉴스핌)",
+      "url": "https://www.newspim.com/news/view/20261218001101"
+    },
+    {
+      "name": "서울서 전세 끼고 집 못 산다…'갭투자 금지' 내년 6월까지 (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10974411"
+    },
+    {
+      "name": "LH, 2030년까지 전세임대 19만1000호 공급 (비즈니스코리아)",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284179"
+    },
+    {
+      "name": "국토장관 '전월세 우려 상황 있어…연내 추가 대책' (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261213n15621"
+    },
+    {
+      "name": "[속보] 뉴욕증시 상승⋯나스닥 1.92%↑ (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2662911"
+    },
+    {
+      "name": "[속보] 뉴욕증시, 기술주 반등에 사흘 연속 상승…나스닥 1.92%↑ (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261219n03284"
+    },
+    {
+      "name": "'네 마녀의 날'도 넘었다…산타랠리 시동, 사흘째 강세 (서플)",
+      "url": "https://supple.kr/news/cmxtkmubjl5n3sz9uzlbbdo9h"
+    }
+  ]
+}
