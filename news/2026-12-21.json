@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-21",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "매물은 쌓이는데 거래는 멈춘 서울 아파트",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "나온 집은 많은데\n팔리지 않는다",
+          "body": "집을 팔려는 분에게 요즘 시장은 답답합니다. 내놓은 집은 많은데 계약으로 이어지는 경우가 적기 때문입니다.\n\n12월 11일 기준 서울 아파트 매매 매물은 8만 5,211건으로 집계됐습니다. 8·3 세제개편안 발표 때보다 41% 늘었습니다.\n\n매물이 쌓였는데도 거래는 살아나지 않고 있습니다. 매물이 많다는 것이 곧 거래가 많다는 뜻은 아닙니다.",
+          "svg": "<text x='200' y='52' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>서울 아파트 매매 매물</text><text x='200' y='128' text-anchor='middle' font-size='44' font-weight='900' fill='INK'>85,211건</text><line x1='80' y1='158' x2='320' y2='158' stroke='MUTED' stroke-width='3'/><text x='200' y='205' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>8·3 발표 때보다</text><text x='200' y='268' text-anchor='middle' font-size='52' font-weight='900' fill='UP'>+41%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "금리와 대출 부담에\n매수자가 망설인다",
+          "body": "매수자가 망설이는 이유는 분명합니다. 높은 금리와 대출 규제 때문에 첫 집 마련이나 갈아타기가 쉽지 않다는 분석이 나옵니다.\n\n강남권 매수세도 약해졌습니다. 8·3 세제개편 이후 강남 3구 중심으로 매수 문의가 줄었다는 분석입니다.\n\n그 사이 매물 증가세는 강남 3구에서 도심과 외곽으로 번지고 있습니다. 팔려는 사람은 늘고 사려는 사람은 줄어든 모습입니다.",
+          "svg": "<rect x='90' y='40' width='220' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='72' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>금리·대출 부담</text><line x1='200' y1='90' x2='200' y2='115' stroke='ACC' stroke-width='4'/><polygon points='190,112 210,112 200,128' fill='ACC'/><rect x='90' y='130' width='220' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='162' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>강남권 매수세 약화</text><line x1='200' y1='180' x2='200' y2='205' stroke='ACC' stroke-width='4'/><polygon points='190,202 210,202 200,218' fill='ACC'/><rect x='90' y='220' width='220' height='50' fill='INK'/><text x='200' y='252' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>매물만 쌓인다</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "팔고 살 때 숫자부터\n차분히 확인해요",
+          "body": "• 매물 수와 실제 거래를 나눠 보기\n• 호가보다 실거래 가격을 함께 확인하기\n• 대출 금리와 세금 부담을 계약 전에 계산해 보기\n\n이 내용은 특정 지역의 집을 사거나 팔라는 뜻이 아닙니다.\n\n매물이 많아도 거래가 따라오지 않으면 시장은 쉽게 흔들립니다. 숫자 하나에 놀라기보다 여러 지표를 함께 보면 판단이 한결 편해집니다. 함께 차근차근 살펴봐요.",
+          "svg": "<g transform='translate(38 0)'><g font-size='20' font-weight='800' fill='INK'><circle cx='63' cy='72' r='15' fill='ACC'/><text x='63' y='79' text-anchor='middle' font-size='18' font-weight='900' fill='PAPER'>1</text><text x='95' y='80'>매물·거래 나눠 보기</text><circle cx='63' cy='134' r='15' fill='ACC'/><text x='63' y='141' text-anchor='middle' font-size='18' font-weight='900' fill='PAPER'>2</text><text x='95' y='142'>실거래가 확인하기</text><circle cx='63' cy='196' r='15' fill='ACC'/><text x='63' y='203' text-anchor='middle' font-size='18' font-weight='900' fill='PAPER'>3</text><text x='95' y='204'>대출·세금 계산하기</text></g></g><text x='200' y='262' text-anchor='middle' font-size='22' font-weight='900' fill='MUTED'>차분히 차근차근</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "나스닥 하루 3% 급락 뒤 4% 급등",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "오늘 떨어지고 내일 오르는\n미국 증시",
+          "body": "미국 주식을 보는 분에게 요즘 장세는 롤러코스터 같습니다. 하루 사이에 크게 내렸다가 크게 오르는 날이 이어지고 있습니다.\n\n12월 10일(현지) 나스닥종합지수는 3.03% 떨어져 2만 3,334.34로 마감했습니다. 다우지수도 3.13% 내렸습니다.\n\n그런데 12월 17일(현지)에는 나스닥이 4.14% 올라 2만 4,420.18로 마감했습니다.",
+          "svg": "<text x='200' y='80' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>나스닥 12월 10일</text><text x='200' y='134' text-anchor='middle' font-size='44' font-weight='900' fill='DOWN'>-3.03%</text><line x1='80' y1='162' x2='320' y2='162' stroke='MUTED' stroke-width='3'/><text x='200' y='205' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>나스닥 12월 17일</text><text x='200' y='262' text-anchor='middle' font-size='44' font-weight='900' fill='UP'>+4.14%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "AI 주가 두 달 급락 끝에\n반등에 나섰다",
+          "body": "두 달간 이어진 매도로 AI 관련주가 많이 떨어져 있었습니다. 12월 17일(현지) 엔비디아는 11.75% 급등하며 반도체 강세를 이끌었습니다.\n\n떨어진 AI 관련주를 투자자들이 다시 사들였다는 분석입니다.\n\n하루 큰 반등이 곧 흐름이 바뀌었다는 뜻은 아닙니다. 며칠 단위의 움직임을 함께 살펴볼 필요가 있습니다.",
+          "svg": "<rect x='90' y='40' width='220' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='72' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>두 달간 매도세</text><line x1='200' y1='90' x2='200' y2='115' stroke='ACC' stroke-width='4'/><polygon points='190,112 210,112 200,128' fill='ACC'/><rect x='90' y='130' width='220' height='50' fill='none' stroke='INK' stroke-width='3'/><text x='200' y='162' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>AI 관련주 급락</text><line x1='200' y1='180' x2='200' y2='205' stroke='ACC' stroke-width='4'/><polygon points='190,202 210,202 200,218' fill='ACC'/><rect x='90' y='220' width='220' height='50' fill='INK'/><text x='200' y='252' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>저가 매수 유입</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "급등락이 잦을수록\n기준을 세워 봐요",
+          "body": "• 하루 등락보다 한 주 흐름을 함께 보기\n• 지수와 개별 종목의 움직임을 나눠 보기\n• 내 투자 기간과 감당할 수 있는 손실을 먼저 정하기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n큰 폭의 등락이 이어지면 마음도 흔들리기 쉽습니다. 기준을 미리 세워 두면 하루의 장에 덜 흔들립니다. 함께 차분하게 준비해요.",
+          "svg": "<polyline points='60,200 110,150 150,185 200,120 240,160 290,90 340,70' fill='none' stroke='INK' stroke-width='5' stroke-linejoin='round'/><circle cx='340' cy='70' r='9' fill='ACC'/><text x='200' y='240' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>흔들려도 기준은 하나</text><text x='200' y='276' text-anchor='middle' font-size='22' font-weight='900' fill='MUTED'>함께 차분하게</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "서울 아파트 매물 8만5000건 돌파…전월세 매물도 16% 늘어 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261211n11529"
+    },
+    {
+      "name": "거래 정체… 매물 쌓이는 서울 아파트 (세계일보)",
+      "url": "https://www.segye.com/newsView/20261130516081"
+    },
+    {
+      "name": "도심·외곽으로 번지는 매물 증가세…서울 아파트 매물 연중 최고 수준 (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261206n10708"
+    },
+    {
+      "name": "[서울데이터랩] 미 뉴욕증시 급락 마감…다우 3.13%↓·나스닥 3.03%↓ (서울신문)",
+      "url": "https://www.seoul.co.kr/news/economy/2026/12/11/20261211500008"
+    },
+    {
+      "name": "[종합] 뉴욕증시, 엔비디아 폭등에 3대 지수 일제히 급등…나스닥 4.14%↑ (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261218n03534"
+    },
+    {
+      "name": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등 (머니투데이)",
+      "url": "https://www.mt.co.kr/world/2026/12/18/2026121806200632304"
+    }
+  ]
+}
