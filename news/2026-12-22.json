@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-22",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "서울 전역 토지거래허가, 6개월 더 이어진다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "서울 전역 토지거래허가\n6개월 더 이어진다",
+          "body": "집을 사려는 분에게 규제가 한동안 더 이어질 전망입니다.\n\n국토교통부는 12월 18일 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장·재지정한다고 밝혔습니다. 기간은 2027년 1월 1일부터 6월 30일까지입니다.\n\n허가구역 안에서 주택을 사면 매입자는 허가일부터 4개월 안에 전입하고 2년 동안 직접 거주해야 합니다.",
+          "svg": "<text x='200' y='70' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>토지거래허가구역</text><text x='200' y='142' text-anchor='middle' font-size='44' font-weight='900' fill='ACC'>6개월 연장</text><line x1='80' y1='172' x2='320' y2='172' stroke='MUTED' stroke-width='3'/><text x='200' y='218' text-anchor='middle' font-size='24' font-weight='800' fill='INK'>2027년 1월 ~ 6월</text><text x='200' y='262' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>서울 전역 · 경기 12곳</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "규제에 매매는 꺾이고\n전세는 오른다",
+          "body": "매체들은 대출 규제와 토지거래허가구역 같은 규제가 매수 심리를 움츠러들게 했다고 봅니다.\n\n한국부동산원 기준 12월 둘째 주(14일) 서울 아파트 매매가격은 전주보다 0.10% 내렸습니다. 하락폭이 전주(-0.05%)보다 커졌습니다.\n\n같은 주 전세가격은 0.06% 올라, 매매와 전세의 흐름이 엇갈렸습니다.",
+          "svg": "<line x1='200' y1='80' x2='200' y2='235' stroke='MUTED' stroke-width='3'/><text x='200' y='70' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>매매 -0.10%</text><rect x='100' y='88' width='100' height='36' fill='DOWN'/><text x='200' y='170' text-anchor='middle' font-size='20' font-weight='900' fill='INK'>전세 +0.06%</text><rect x='200' y='180' width='60' height='36' fill='UP'/><text x='200' y='270' text-anchor='middle' font-size='18' font-weight='700' fill='MUTED'>주간 변동 (12월 14일 기준)</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "집 사기 전 규제를\n먼저 확인해요",
+          "body": "• 집을 사기 전에 허가구역 지정 여부부터 확인하기\n• 실거주 요건과 전입 기한을 계약 전에 따져 보기\n• 매매 지표와 전세 지표를 나눠서 보기\n\n이 내용은 특정 지역의 집을 사거나 팔라는 뜻이 아닙니다.\n\n규제가 바뀔 때마다 마음이 조급해지기 쉽습니다. 기준을 차분히 세워 두면 판단이 한결 편해집니다. 함께 살펴봐요.",
+          "svg": "<text x='200' y='80' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>집 사기 전 확인 3가지</text><text x='200' y='145' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>1 · 허가구역 여부</text><text x='200' y='195' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>2 · 실거주 요건</text><text x='200' y='245' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>3 · 대출·세금 계산</text><text x='200' y='280' text-anchor='middle' font-size='18' font-weight='700' fill='MUTED'>차분히 함께 준비해요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "나흘 연속 상승한 뉴욕증시, AI 종목은 엇갈렸다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "나흘 연속 올랐지만\n종목은 엇갈렸다",
+          "body": "미국 주식을 보는 분에게 요즘 장세는 오르는 날이 이어지는 모습입니다.\n\n12월 21일(현지) 뉴욕증시 3대 지수는 모두 올랐습니다. S&P500은 0.66% 오른 7,349.16, 나스닥종합지수는 0.52% 오른 2만 5,017.28로 마감했습니다.\n\n4거래일 연속 상승이며, 이날은 오후 1시에 조기 폐장했습니다.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>12월 21일 마감</text><text x='200' y='120' text-anchor='middle' font-size='40' font-weight='900' fill='UP'>S&amp;P500 +0.66%</text><text x='200' y='170' text-anchor='middle' font-size='32' font-weight='900' fill='UP'>나스닥 +0.52%</text><line x1='80' y1='195' x2='320' y2='195' stroke='MUTED' stroke-width='3'/><text x='200' y='238' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>나스닥 25,017.28</text><text x='200' y='270' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>4거래일 연속 상승</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "대형 기술주만 웃고\nAI 관련주는 갈렸다",
+          "body": "지수는 함께 올랐지만 안쪽은 달랐습니다. 알파벳과 메타 등 대형 기술주가 상승을 이끌었습니다.\n\n반면 필라델피아 반도체지수는 0.7% 떨어졌습니다. 생성형 AI 기업 앤트로픽은 나스닥100 편입 첫날 4.2% 급락했습니다.\n\n한 기사는 산타랠리 속에서 AI 기업을 옥석 가리기로 보는 흐름이라고 짚었습니다.",
+          "svg": "<text x='200' y='55' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>대형 기술주</text><text x='200' y='102' text-anchor='middle' font-size='28' font-weight='900' fill='UP'>알파벳·메타 상승</text><line x1='80' y1='132' x2='320' y2='132' stroke='MUTED' stroke-width='3'/><text x='200' y='180' text-anchor='middle' font-size='28' font-weight='900' fill='DOWN'>반도체지수 -0.7%</text><text x='200' y='228' text-anchor='middle' font-size='28' font-weight='900' fill='DOWN'>앤트로픽 -4.2%</text><text x='200' y='270' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>지수는 올랐지만 엇갈렸다</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "급등락 속에서도\n기준을 세워 봐요",
+          "body": "• 하루 지수보다 여러 날의 흐름을 함께 보기\n• 같은 AI 관련주라도 사업과 실적을 나눠 보기\n• 내 투자 기간과 감당할 손실 폭을 먼저 정하기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n큰 폭의 오름과 내림이 이어질수록 마음이 흔들리기 쉽습니다. 기준을 미리 세워 두면 하루의 장에 덜 흔들립니다. 함께 차분하게 준비해요.",
+          "svg": "<line x1='50' y1='150' x2='350' y2='150' stroke='MUTED' stroke-width='3' stroke-dasharray='8 6'/><polyline points='50,200 100,160 150,205 200,135 250,185 300,150 350,175' fill='none' stroke='INK' stroke-width='5' stroke-linejoin='round'/><text x='200' y='240' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>기준선을 먼저 세우기</text><text x='200' y='272' text-anchor='middle' font-size='20' font-weight='900' fill='MUTED'>함께 차분하게</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "국토부 '서울 전역·경기도 12개 지역 토허제 유지...내년 6월까지 연장' (머니투데이)",
+      "url": "https://www.mt.co.kr/estate/2026/12/18/2026121814201112891"
+    },
+    {
+      "name": "[속보] 서울 전역·경기도 12곳 토지거래허가구역 6개월 연장 (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10974056"
+    },
+    {
+      "name": "부동산원 주간 아파트 가격동향, 12월 둘째 주 (비즈워치)",
+      "url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0035"
+    },
+    {
+      "name": "S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak (CEO Economy)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+    },
+    {
+      "name": "[뉴욕증시 마감] 기술주 반등에 나흘째 상승…나스닥 0.52%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261222072041612"
+    },
+    {
+      "name": "뉴욕증시, 빅테크 강세에 4거래일 상승 마감…S&P500, 0.66%↑ (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261222n02823"
+    },
+    {
+      "name": "현금 쥔 빅테크만 웃었다…산타랠리 속 AI 옥석 가리기 [뉴욕마감] (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261222n02805"
+    },
+    {
+      "name": "'4일새 6%↑' S&P500, 12월 낙폭 만회…앤트로픽은 4%대↓ (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261222n02819"
+    }
+  ]
+}
