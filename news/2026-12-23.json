@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "서울 아파트 거래 27% 줄고 매매값도 꺾였다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "서울 아파트 거래가\n뚝 끊겼다",
+          "body": "아파트를 사고팔려는 분에게 요즘 서울 시장은 거래 자체가 줄어든 모습입니다.\n\n서울시 발표에 따르면 11월 서울 아파트 매매 거래량은 3,287건으로 전월보다 26.7% 줄었습니다.\n\n신고 기한이 남아 있어 최종 건수는 조금 늘 수 있다는 점도 함께 봐야 합니다.",
+          "svg": "<text x='200' y='70' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>11월 서울 아파트 매매</text><text x='200' y='150' text-anchor='middle' font-size='44' font-weight='900' fill='INK'>3,287건</text><line x1='80' y1='175' x2='320' y2='175' stroke='MUTED' stroke-width='3'/><text x='200' y='228' text-anchor='middle' font-size='30' font-weight='900' fill='DOWN'>전월 대비 -26.7%</text><text x='200' y='270' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>거래 신고 기한 진행 중</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "사려는 마음이 식자\n매매값도 꺾였다",
+          "body": "거래가 줄어든 가장 큰 이유로 매수 심리가 식은 점이 꼽힙니다.\n\n한국부동산원 기준 12월 둘째 주(14일) 서울 아파트 매매가격은 전주보다 0.10% 내렸습니다. 강남 3구 등 고가 단지에서 하락 거래가 나오며 3년 8개월 만에 가장 큰 주간 하락폭입니다.\n\n부동산원은 관망세가 이어지는 가운데 일부 주요 단지에서 하락 거래가 생겼다고 설명했습니다.",
+          "svg": "<text x='200' y='80' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>거래 감소</text><text x='200' y='128' text-anchor='middle' font-size='24' font-weight='900' fill='MUTED'>↓</text><text x='200' y='176' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>매수 심리 둔화</text><text x='200' y='224' text-anchor='middle' font-size='24' font-weight='900' fill='MUTED'>↓</text><text x='200' y='268' text-anchor='middle' font-size='26' font-weight='900' fill='DOWN'>매매가격 하락</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "거래가 멈춘 시장일수록\n기준이 필요해요",
+          "body": "• 내가 살 집의 실거래 흐름을 여러 달 보기\n• 대출 한도와 금리, 세금을 계약 전에 계산해 보기\n• 시장 한 주의 움직임에 결정을 맡기지 않기\n\n이 내용은 특정 지역의 집을 사거나 팔라는 뜻이 아닙니다.\n\n거래가 뜸해지면 마음도 조급해지기 쉽습니다. 차분히 기준을 세우고 함께 준비해요.",
+          "svg": "<circle cx='110' cy='115' r='18' fill='ACC'/><text x='110' y='123' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>1</text><text x='150' y='123' font-size='24' font-weight='800' fill='INK'>실거래 흐름 확인</text><circle cx='110' cy='185' r='18' fill='ACC'/><text x='110' y='193' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>2</text><text x='150' y='193' font-size='24' font-weight='800' fill='INK'>대출·세금 계산</text><circle cx='110' cy='255' r='18' fill='ACC'/><text x='110' y='263' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>3</text><text x='150' y='263' font-size='24' font-weight='800' fill='INK'>기준 세우고 결정</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "반도체 규제 발표에 나스닥 1.08% 하락",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "나스닥 1.08% 하락\n반도체주가 급락했다",
+          "body": "미국 주식을 보는 분에게 오늘 장은 반도체주 중심의 하락이었습니다.\n\n12월 22일(현지) 뉴욕증시에서 나스닥종합지수는 1.08% 내린 24,745.98로 마감했습니다. S&P500은 0.42% 내린 7,318.07, 다우는 0.04% 내린 49,781.23이었습니다.\n\n지수 하락폭보다 반도체주 쪽이 훨씬 컸습니다.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>12월 22일 마감</text><text x='200' y='120' text-anchor='middle' font-size='36' font-weight='900' fill='DOWN'>나스닥 -1.08%</text><text x='200' y='168' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>24,745.98</text><line x1='80' y1='195' x2='320' y2='195' stroke='MUTED' stroke-width='3'/><text x='200' y='238' text-anchor='middle' font-size='26' font-weight='900' fill='DOWN'>S&amp;P500 -0.42%</text><text x='200' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>다우 -0.04%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "수출통제 법안에\n반도체주가 무너졌다",
+          "body": "미국 하원이 중국의 첨단 AI 반도체 확보와 자체 생산을 제한하는 수출통제 법안을 통과시켰습니다.\n\n중국이 맞대응을 예고하면서 반도체 판매와 핵심 소재 조달에 대한 걱정이 커졌습니다. 여기에 엔비디아 신용등급 강등 소식이 겹쳤습니다.\n\n반면 메타는 1.32%, 월마트는 1.05% 올랐고 에너지주는 유가 상승으로 강세였습니다.",
+          "svg": "<text x='200' y='70' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>필라델피아 반도체지수</text><rect x='80' y='90' width='240' height='36' fill='DOWN'/><text x='200' y='158' text-anchor='middle' font-size='30' font-weight='900' fill='DOWN'>-4.57%</text><line x1='80' y1='185' x2='320' y2='185' stroke='MUTED' stroke-width='3'/><text x='200' y='235' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>엔비디아 -4.60%</text><text x='200' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>수출통제 법안 통과 여파</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "한 업종에 쏠리면\n비중부터 살펴봐요",
+          "body": "• 반도체처럼 한 업종에 쏠린 비중을 점검하기\n• 지수 대신 내가 보유한 종목의 이유를 다시 보기\n• 감당할 손실 폭을 미리 적어 두기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n한 업종이 흔들리면 마음도 함께 흔들립니다. 미리 정한 기준이 있으면 하루의 장에 덜 흔들립니다. 함께 차분하게 살펴봐요.",
+          "svg": "<rect x='60' y='60' width='280' height='180' rx='16' fill='none' stroke='MUTED' stroke-width='4'/><text x='200' y='130' text-anchor='middle' font-size='30' font-weight='900' fill='INK'>반도체 비중</text><text x='200' y='180' text-anchor='middle' font-size='22' font-weight='800' fill='MUTED'>어느 업종에 쏠렸나?</text><text x='200' y='270' text-anchor='middle' font-size='20' font-weight='900' fill='ACC'>함께 점검해요</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "서울 아파트값 0.10%↓…강남 3구 급락에 3년 8개월 만에 최대 낙폭 (세계일보)",
+      "url": "https://www.segye.com/newsView/20261217512474"
+    },
+    {
+      "name": "서울 아파트 거래 27% 감소…동북권 집값 상승 주도 (아시아투데이)",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009087"
+    },
+    {
+      "name": "美 대중 반도체 수출규제 강화에 기술주 급락…나스닥 1.08%↓ [투자360] (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10977826"
+    },
+    {
+      "name": "[뉴욕증시] 美·中 반도체 갈등 재확산에 기술주 약세…나스닥 1.08%↓ (신아일보)",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098359"
+    },
+    {
+      "name": "[뉴욕증시 마감] 美 대중 반도체 규제에 일제히 하락…나스닥 1.08%↓ (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261223n03381"
+    }
+  ]
+}
