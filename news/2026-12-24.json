@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "서울 전셋값 누적 상승률, 지난해의 3배",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "전세 구하기가\n더 힘들어졌다",
+          "body": "전세를 구하는 분께는 올해 서울 전셋값이 계속 오른 것이 큰 부담입니다.\n\n한국부동산원에 따르면 12월 둘째 주(14일 기준) 서울 아파트 전셋값의 올해 누적 상승률은 9.85%입니다. 지난해 같은 기간(3.38%)의 약 3배입니다.\n\n매매값이 꺾이는 동안에도 전셋값은 올랐습니다.",
+          "svg": "<rect x='110' y='182' width='80' height='58' fill='MUTED'/><text x='150' y='168' text-anchor='middle' font-size='24' font-weight='800' fill='MUTED'>3.38%</text><rect x='230' y='70' width='80' height='170' fill='UP'/><text x='270' y='58' text-anchor='middle' font-size='32' font-weight='900' fill='UP'>9.85%</text><line x1='90' y1='240' x2='330' y2='240' stroke='MUTED' stroke-width='3'/><text x='150' y='274' text-anchor='middle' font-size='20' font-weight='700' fill='INK'>지난해</text><text x='270' y='274' text-anchor='middle' font-size='20' font-weight='700' fill='INK'>올해</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "전세로 나올 집이\n줄어들고 있다",
+          "body": "전셋값이 오르는 가장 큰 이유는 전세 매물이 줄어든 데 있습니다.\n\n전세로 나오는 집이 줄어든 흐름이 이어지고 있습니다. 여기에 내년 봄 이사철을 앞두고 입주 물량까지 줄어든다는 분석이 나옵니다.\n\n대출 규제가 강해지면서 전세 물건이 줄었다는 분석도 있습니다.",
+          "svg": "<rect x='120' y='40' width='160' height='48' rx='10' fill='none' stroke='MUTED' stroke-width='3'/><text x='200' y='72' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>입주 물량 감소</text><text x='200' y='118' text-anchor='middle' font-size='24' font-weight='900' fill='MUTED'>↓</text><rect x='120' y='132' width='160' height='48' rx='10' fill='none' stroke='MUTED' stroke-width='3'/><text x='200' y='164' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>전세 매물 감소</text><text x='200' y='210' text-anchor='middle' font-size='24' font-weight='900' fill='MUTED'>↓</text><rect x='120' y='224' width='160' height='48' rx='10' fill='UP'/><text x='200' y='256' text-anchor='middle' font-size='22' font-weight='900' fill='PAPER'>전셋값 상승</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "가격이 오를수록\n차분히 확인해요",
+          "body": "전세는 큰 돈이 오가는 계약이라 조급해지기 쉽습니다.\n\n가격이 오를 때일수록 계약 조건과 집의 권리관계를 천천히 살펴보는 것이 중요합니다.\n\n혼자 고민하지 말고 함께 기준을 세워 봐요.",
+          "svg": "<rect x='120' y='70' width='160' height='140' rx='14' fill='none' stroke='MUTED' stroke-width='4'/><text x='200' y='135' text-anchor='middle' font-size='30' font-weight='900' fill='INK'>계약 전 확인</text><text x='200' y='180' text-anchor='middle' font-size='22' font-weight='800' fill='ACC'>권리관계·조건</text><text x='200' y='260' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>천천히, 함께</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "엔비디아 반등에 나스닥 1.14% 상승",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "나스닥 1.14% 반등\n반도체주가 살아났다",
+          "body": "전날 크게 흔들린 미국 주식 시장이 하루 만에 다시 올랐습니다.\n\n12월 23일(현지) 뉴욕증시에서 나스닥종합지수는 1.14% 오른 25,028.96으로 마감했습니다. S&P500은 0.82% 오른 7,378.44, 다우는 0.65% 오른 50,106.46이었습니다.\n\n엔비디아가 4.36% 반등하며 지수를 끌어올렸습니다.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>12월 23일 마감</text><text x='200' y='120' text-anchor='middle' font-size='36' font-weight='900' fill='UP'>나스닥 +1.14%</text><text x='200' y='168' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>25,028.96</text><line x1='80' y1='195' x2='320' y2='195' stroke='MUTED' stroke-width='3'/><text x='200' y='238' text-anchor='middle' font-size='26' font-weight='900' fill='UP'>S&amp;P500 +0.82%</text><text x='200' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>다우 +0.65%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "전날 급락 뒤\n매수세가 들어왔다",
+          "body": "22일에는 미국 하원의 중국 대상 첨단 반도체 수출 통제 법안 통과와 엔비디아 신용등급 강등 소식이 겹쳤습니다. 이날 필라델피아 반도체지수는 4.57% 떨어졌습니다.\n\n다음 날 엔비디아가 반등하면서 급락 뒤에 매수세가 들어왔다는 해석이 나옵니다.\n\n수출 규제 불확실성은 남아 있어 흐름을 더 지켜봐야 합니다.",
+          "svg": "<text x='200' y='80' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>22일 반도체지수</text><rect x='80' y='95' width='219' height='30' fill='DOWN'/><text x='200' y='160' text-anchor='middle' font-size='30' font-weight='900' fill='DOWN'>-4.57%</text><text x='200' y='195' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>23일 엔비디아</text><rect x='80' y='210' width='209' height='30' fill='UP'/><text x='200' y='275' text-anchor='middle' font-size='30' font-weight='900' fill='UP'>+4.36%</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "하루의 등락보다\n내 기준을 먼저 봐요",
+          "body": "• 하루 등락 대신 여러 날의 흐름 보기\n• 보유 종목을 고른 이유를 적어 두기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n하루의 오르내림에 마음이 흔들리기 쉽습니다. 기준을 함께 세워 차분히 가요.",
+          "svg": "<polyline points='80,200 140,150 200,230 260,130 320,170' fill='none' stroke='ACC' stroke-width='6' stroke-linejoin='round'/><circle cx='80' cy='200' r='8' fill='ACC'/><circle cx='140' cy='150' r='8' fill='ACC'/><circle cx='200' cy='230' r='8' fill='ACC'/><circle cx='260' cy='130' r='8' fill='ACC'/><circle cx='320' cy='170' r='8' fill='ACC'/><text x='200' y='270' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>여러 날의 흐름으로</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "서울 전셋값 누적 상승률, 작년의 3배… 집값은 3년8개월래 최대 낙폭 (수플)",
+      "url": "https://supple.kr/news/cmxr79a9w4px7sz9uo3xmezi9"
+    },
+    {
+      "name": "전세물건 감소에 전셋값 상승·월세거래 증가 (뉴시스)",
+      "url": "https://mobile.newsis.com/view/NISX20260105_0003465394"
+    },
+    {
+      "name": "[뉴욕증시 마감] 반도체주 반등에 일제히 상승…나스닥 1.14%↑ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261224073049293"
+    },
+    {
+      "name": "[뉴욕마감]나스닥 1.08%↓…반도체 수출 규제·엔비디아 강등에 나흘 랠리 종료 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261223n02799"
+    },
+    {
+      "name": "[서울데이터랩]미 증시 일제 상승 마감…나스닥 1.14%↑, 반도체 강세 두드러져 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261224n02571"
+    }
+  ]
+}
