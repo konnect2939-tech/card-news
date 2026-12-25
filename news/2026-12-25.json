@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-25",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "서울 아파트값 4주째 하락, 낙폭 커져",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "서울 아파트값이\n4주째 내리고 있다",
+          "body": "집을 사거나 팔려는 분들께 요즘 서울 아파트 시장은 불안한 흐름입니다.\n\n한국부동산원에 따르면 12월 셋째 주(21일 기준) 서울 아파트 매매가격은 전주보다 0.11% 내렸습니다. 4주 연속 하락이고, 하락 폭은 직전 주(-0.10%)보다 커졌습니다.\n\n같은 기간 전셋값은 0.03% 올라 98주째 상승세를 이어갔습니다.\n\n전세를 구하는 분과 집을 팔려는 분이 서로 다른 흐름을 겪고 있어 혼란스럽게 느껴질 수 있습니다.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='36' font-weight='900' fill='DOWN'>4주 연속 하락</text><text x='200' y='98' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>서울 아파트 매매가격</text><line x1='80' y1='150' x2='320' y2='150' stroke='MUTED' stroke-width='3'/><rect x='110' y='150' width='80' height='60' fill='MUTED'/><text x='150' y='240' text-anchor='middle' font-size='24' font-weight='800' fill='MUTED'>-0.10%</text><text x='150' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='INK'>직전 주</text><rect x='230' y='150' width='80' height='66' fill='DOWN'/><text x='270' y='240' text-anchor='middle' font-size='30' font-weight='900' fill='DOWN'>-0.11%</text><text x='270' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='INK'>이번 주</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "하락하는 곳이\n늘어나고 있다",
+          "body": "하락세가 서울 곳곳으로 넓어지고 있습니다. 서울 25개 자치구 중 하락 지역은 12곳으로 늘었습니다.\n\n특히 송파구(-0.73%)와 강남구(-0.46%)의 낙폭이 컸습니다. 한강벨트 아파트 낙폭도 커졌다는 보도입니다. 하락 지역이 늘어난다는 점은 지켜볼 필요가 있는 신호입니다.\n\n거래가 크게 줄어든 상황에서 가격까지 밀리기 시작한 흐름이라 주의가 필요합니다.",
+          "svg": "<rect x='123' y='52' width='26' height='26' rx='4' fill='DOWN'/><rect x='155' y='52' width='26' height='26' rx='4' fill='DOWN'/><rect x='187' y='52' width='26' height='26' rx='4' fill='DOWN'/><rect x='219' y='52' width='26' height='26' rx='4' fill='DOWN'/><rect x='251' y='52' width='26' height='26' rx='4' fill='DOWN'/><rect x='123' y='84' width='26' height='26' rx='4' fill='DOWN'/><rect x='155' y='84' width='26' height='26' rx='4' fill='DOWN'/><rect x='187' y='84' width='26' height='26' rx='4' fill='DOWN'/><rect x='219' y='84' width='26' height='26' rx='4' fill='DOWN'/><rect x='251' y='84' width='26' height='26' rx='4' fill='DOWN'/><rect x='123' y='116' width='26' height='26' rx='4' fill='DOWN'/><rect x='155' y='116' width='26' height='26' rx='4' fill='DOWN'/><rect x='187' y='116' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='219' y='116' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='251' y='116' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='123' y='148' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='155' y='148' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='187' y='148' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='219' y='148' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='251' y='148' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='123' y='180' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='155' y='180' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='187' y='180' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='219' y='180' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><rect x='251' y='180' width='26' height='26' rx='4' fill='none' stroke='MUTED' stroke-width='2'/><text x='200' y='250' text-anchor='middle' font-size='34' font-weight='900' fill='DOWN'>12곳 하락</text><text x='200' y='282' text-anchor='middle' font-size='20' font-weight='700' fill='MUTED'>서울 25개 자치구 중</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "사고파는 기준을\n미리 세워 두세요",
+          "body": "가격이 흔들릴 때일수록 조급해지기 쉽습니다.\n\n집을 사려면 대출 상환 계획과 생활비 여유를 먼저 점검하고, 팔려면 목표 가격과 시기를 미리 정해 두면 도움이 됩니다.\n\n계약 조건과 자금 계획을 글로 적어 두면 감정이 아닌 기준으로 판단하는 데 도움이 됩니다.\n\n흔들릴 때일수록 함께 기준을 세워 차분히 가요.",
+          "svg": "<rect x='80' y='62' width='240' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='100,90 108,98 122,82' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='140' y='98' font-size='22' font-weight='800' fill='INK'>대출 상환 계획</text><rect x='80' y='132' width='240' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='100,160 108,168 122,152' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='140' y='168' font-size='22' font-weight='800' fill='INK'>생활비 여유 점검</text><rect x='80' y='202' width='240' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='100,230 108,238 122,222' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='140' y='238' font-size='22' font-weight='800' fill='INK'>목표 가격·시기</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "산타랠리 기대에 뉴욕증시 3대 지수 상승",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "산타랠리 기대에\n뉴욕증시 상승",
+          "body": "미국 주식을 보는 분들께 연말 장세가 반가운 소식이었습니다.\n\n12월 24일(현지) 뉴욕증시는 크리스마스 이브라 일찍 문을 닫았지만 세 지수가 모두 올랐습니다. 나스닥종합지수는 0.63% 오른 25,187.15, S&P500은 0.71% 오른 7,430.93, 다우는 0.86% 오른 50,539.15로 마감했습니다.\n\n12월 25일은 성탄절이라 미국 증시가 쉽니다.",
+          "svg": "<text x='200' y='34' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>12월 24일 마감 (현지)</text><rect x='90' y='124' width='60' height='126' fill='UP'/><text x='120' y='114' text-anchor='middle' font-size='22' font-weight='900' fill='UP'>+0.63%</text><text x='120' y='272' text-anchor='middle' font-size='18' font-weight='700' fill='INK'>나스닥</text><rect x='170' y='108' width='60' height='142' fill='UP'/><text x='200' y='98' text-anchor='middle' font-size='22' font-weight='900' fill='UP'>+0.71%</text><text x='200' y='272' text-anchor='middle' font-size='18' font-weight='700' fill='INK'>S&amp;P500</text><rect x='250' y='78' width='60' height='172' fill='UP'/><text x='280' y='68' text-anchor='middle' font-size='22' font-weight='900' fill='UP'>+0.86%</text><text x='280' y='272' text-anchor='middle' font-size='18' font-weight='700' fill='INK'>다우</text><line x1='80' y1='250' x2='320' y2='250' stroke='MUTED' stroke-width='3'/>"
+        },
+        {
+          "step": "WHY",
+          "headline": "무역휴전 연장 기대,\n기술주에 매수세",
+          "body": "전날 발표된 미·중 무역휴전 6개월 연장 소식에 낙관론이 이어졌습니다.\n\n연말을 앞두고 AI·기술주를 중심으로 저가 매수세가 들어오면서 지수를 끌어올렸다는 해석이 나옵니다. 무역 관련 불확실성이 줄면 투자 심리가 살아난다는 점이 배경으로 꼽혔습니다.\n\n다만 하루 상승만으로 시장의 방향을 단정하기는 어렵습니다.",
+          "svg": "<rect x='80' y='50' width='240' height='50' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><text x='200' y='83' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>무역휴전 6개월 연장</text><line x1='200' y1='100' x2='200' y2='122' stroke='MUTED' stroke-width='3'/><polygon points='188,120 212,120 200,134' fill='MUTED'/><rect x='80' y='136' width='240' height='50' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><text x='200' y='169' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>AI·기술주 저가 매수</text><line x1='200' y1='186' x2='200' y2='208' stroke='MUTED' stroke-width='3'/><polygon points='188,206 212,206 200,220' fill='MUTED'/><rect x='80' y='222' width='240' height='50' rx='12' fill='UP'/><text x='200' y='255' text-anchor='middle' font-size='22' font-weight='900' fill='PAPER'>지수 상승</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "연말 장세, 차분히\n기준을 점검해요",
+          "body": "• 보유 종목을 고른 이유가 아직 맞는지 점검하기\n• 사고파는 원칙을 미리 적어 두기\n• 여유 자금 안에서 투자하기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n하루의 등락에 마음이 흔들릴 때는 투자 원칙을 다시 읽어 보는 것도 방법입니다.\n\n시장이 흔들릴 때 함께 기준을 지켜 봐요.",
+          "svg": "<circle cx='200' cy='130' r='90' fill='none' stroke='MUTED' stroke-width='4'/><circle cx='200' cy='130' r='56' fill='none' stroke='ACC' stroke-width='6'/><circle cx='200' cy='130' r='22' fill='ACC'/><text x='200' y='262' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>내 기준 먼저</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "서울 아파트값 4주째 하락…전셋값은 98주 연속 상승 (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261225n00283"
+    },
+    {
+      "name": "4주 연속 빠진 서울 아파트값…한강벨트 낙폭↑ (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026122414264886792"
+    },
+    {
+      "name": "전국 아파트값 보합…서울 매매가격 0.11% 하락, 전셋값은 0.05% 상승 (포인트데일리)",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331364"
+    },
+    {
+      "name": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261225n00843"
+    },
+    {
+      "name": "뉴욕증시, 산타 랠리 기대에 상승 마감···나스닥 0.6%↑ (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20261225n01549"
+    }
+  ]
+}
