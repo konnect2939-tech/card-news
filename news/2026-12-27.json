@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "고위험 주담대 규제 강화, 내년 1분기부터",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "대출 문턱이\n또 높아집니다",
+          "body": "내 집 마련이나 갈아타기를 준비하는 분들께 대출 한도가 더 줄 수 있는 소식입니다.\n\n금융위원회는 12월 10일 고위험 주택담보대출의 자본규제를 강화하는 방안을 내놓았습니다. 2027년 1분기부터 적용될 예정입니다.\n\n집값이 15억 원을 넘고 LTV가 40%를 넘거나, 대출액이 4억 원을 넘고 DSR이 35%를 넘으면 위험가중치가 3배로 높아집니다.",
+          "svg": "<text x='200' y='52' text-anchor='middle' font-size='22' font-weight='800' fill='MUTED'>고위험 주담대</text><text x='200' y='146' text-anchor='middle' font-size='84' font-weight='900' fill='UP'>3배</text><text x='200' y='186' text-anchor='middle' font-size='24' font-weight='800' fill='INK'>위험가중치 상향</text><line x1='60' y1='220' x2='340' y2='220' stroke='MUTED' stroke-width='3'/><text x='200' y='256' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>2027년 1분기부터</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "은행이 고가 대출을\n줄이도록 설계했어요",
+          "body": "위험가중치가 높아지면 은행은 같은 대출에도 더 많은 자본을 쌓아야 합니다. 그만큼 부담이 커져 큰 금액의 주담대 취급을 줄이게 됩니다.\n\n정부는 고가 주택의 투기성 대출을 억제하려는 목적이라고 설명합니다. 집값이 높은 곳일수록 대출 한도가 먼저 줄어드는 흐름입니다.\n\n같은 집이라도 대출 조건에 따라 받을 수 있는 금액이 달라질 수 있어 미리 확인하는 것이 중요합니다.",
+          "svg": "<rect x='90' y='40' width='220' height='52' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><text x='200' y='74' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>위험가중치 ↑</text><line x1='200' y1='92' x2='200' y2='116' stroke='MUTED' stroke-width='3'/><polygon points='188,114 212,114 200,128' fill='MUTED'/><rect x='90' y='128' width='220' height='52' rx='12' fill='none' stroke='UP' stroke-width='3'/><text x='200' y='162' text-anchor='middle' font-size='22' font-weight='800' fill='UP'>은행 자본 부담 ↑</text><line x1='200' y1='180' x2='200' y2='204' stroke='MUTED' stroke-width='3'/><polygon points='188,202 212,202 200,216' fill='MUTED'/><rect x='90' y='216' width='220' height='52' rx='12' fill='INK'/><text x='200' y='250' text-anchor='middle' font-size='20' font-weight='900' fill='PAPER'>고가 대출 축소</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "대출 한도부터\n미리 계산해 봐요",
+          "body": "• 집값과 대출액으로 LTV 비율 계산해 보기\n• 현재 소득 기준으로 DSR이 얼마인지 확인하기\n• 은행 공지에서 2027년 적용 기준 확인하기\n\n이 내용은 특정 상품이나 거래를 권하는 것이 아닙니다.\n\n대출 한도는 소득, 집값, 기존 대출에 따라 달라집니다. 규제가 바뀔 때는 기준을 미리 알아 두는 쪽이 손해를 줄입니다. 함께 차근차근 준비해요.",
+          "svg": "<rect x='60' y='40' width='280' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='96,68 104,76 118,60' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='210' y='77' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>LTV 비율 계산</text><rect x='60' y='116' width='280' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='96,144 104,152 118,136' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='210' y='153' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>DSR 점검하기</text><rect x='60' y='192' width='280' height='56' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><polyline points='96,220 104,228 118,212' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='210' y='229' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>은행 공지 확인</text><text x='200' y='284' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>기준은 미리 준비해요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "미중 무역휴전 연장에 뉴욕증시 상승",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "무역 긴장이 풀리자\n뉴욕증시가 올랐어요",
+          "body": "미국 주식을 보는 분들께 연말 장세에 활기를 준 하루였습니다.\n\n미국과 중국은 무역전쟁 휴전 기한을 2027년 1월 10일에서 7월 10일로 6개월 늘리기로 했습니다.\n\n12월 24일(현지) 뉴욕증시는 상승 마감했습니다. 다우 0.86%, S&P500 0.71%, 나스닥 0.63% 올랐습니다.\n\n시장에서는 두 나라의 긴장이 한동안 누그러질 것이라는 낙관론이 나왔습니다.",
+          "svg": "<text x='200' y='56' text-anchor='middle' font-size='22' font-weight='800' fill='MUTED'>미중 휴전 기한</text><text x='200' y='132' text-anchor='middle' font-size='40' font-weight='900' fill='INK'>7월 10일까지</text><text x='200' y='176' text-anchor='middle' font-size='26' font-weight='800' fill='UP'>6개월 연장</text><line x1='60' y1='210' x2='340' y2='210' stroke='MUTED' stroke-width='3'/><text x='200' y='250' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>12월 24일 뉴욕증시 상승</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "반도체 수출 규제는\n여전히 변수예요",
+          "body": "지수가 오른 날에도 반도체주는 약했습니다. 필라델피아 반도체지수는 0.9% 내렸습니다.\n\n미국이 첨단 AI 반도체의 신규 수출 규제를 밝히자 중국이 반발하고 있습니다. 무역 갈등이 다시 불붙을 가능성이 남아 있다는 분석입니다.\n\n반도체는 AI 투자와 연결된 업종이라 규제 소식에 민감하게 반응해 왔습니다.\n\n그래서 지수 하나보다 업종별 흐름을 함께 보는 것이 중요합니다.",
+          "svg": "<text x='150' y='52' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>나스닥</text><text x='250' y='52' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>반도체지수</text><rect x='110' y='87' width='80' height='63' rx='8' fill='UP'/><text x='150' y='76' text-anchor='middle' font-size='22' font-weight='900' fill='UP'>+0.63%</text><rect x='210' y='150' width='80' height='90' rx='8' fill='DOWN'/><text x='250' y='266' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.9%</text><line x1='80' y1='150' x2='320' y2='150' stroke='MUTED' stroke-width='3'/>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "휴전 같은 뉴스에도\n흔들리지 않는 기준을",
+          "body": "• 보유 종목을 고른 이유를 글로 적어 두기\n• 무역·금리처럼 큰 이슈의 발표 일정 확인하기\n• 한 업종에 몰리지 않게 나눠 두기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n연말에는 휴장과 조기 폐장이 이어져 짧은 등락에 더 흔들리기 쉽습니다. 하루의 등락에 마음이 흔들릴 때는 적어 둔 원칙을 다시 봐요. 함께 차분하게 이겨내요.",
+          "svg": "<rect x='50' y='100' width='95' height='60' rx='10' fill='ACC'/><rect x='152' y='100' width='95' height='60' rx='10' fill='MUTED'/><rect x='254' y='100' width='95' height='60' rx='10' fill='INK'/><text x='97.5' y='196' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>원칙</text><text x='199.5' y='196' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>일정</text><text x='301.5' y='196' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>분산</text><line x1='60' y1='224' x2='340' y2='224' stroke='MUTED' stroke-width='3'/><text x='200' y='262' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>나눠 담고 원칙 지키기</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "내년부터 15억원 넘는 주택대출, 더 깐깐해진다 (SBS Biz)",
+      "url": "https://biz.sbs.co.kr/amp/article/20000352104"
+    },
+    {
+      "name": "고위험 주담대 위험가중치 2~4배↑…내년 1분기 대출 문턱 높아진다 (슈퍼톡 supple)",
+      "url": "https://supple.kr/news/cmxgyyqtt1ydtgl1gzlagtvkp"
+    },
+    {
+      "name": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상 [뉴욕마감] (머니투데이)",
+      "url": "https://www.mt.co.kr/world/2026/12/25/2026122503454784105"
+    },
+    {
+      "name": "미중 무역휴전 연장…산타랠리 재개 [뉴욕마감] (머니투데이)",
+      "url": "https://www.mt.co.kr/world/2026/12/24/2026122407011831619"
+    }
+  ]
+}
