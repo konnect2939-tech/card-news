@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-28",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "강남권 집값 하락폭 확대, 서울 절반 하락",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "강남 집값부터\n떨어지고 있어요",
+          "body": "집을 사거나 갈아타려는 분들께 집값 흐름이 더 헷갈려진 소식입니다.\n\n12월 24일 발표된 한국부동산원 주간 조사에서 서울 아파트 매매가격은 강남권이 특히 많이 내렸습니다. 송파구 0.73%, 강남구 0.46%, 서초구 0.31% 하락했습니다.\n\n서울 자치구의 절반인 12곳이 하락으로 돌아섰습니다.\n\n같은 서울 안에서도 지역마다 흐름이 크게 달라 내 집과 비교해 보는 것이 중요합니다.",
+          "svg": "<text x='200' y='50' text-anchor='middle' font-size='22' font-weight='800' fill='MUTED'>서울 아파트 매매가격</text><line x1='50' y1='130' x2='350' y2='130' stroke='MUTED' stroke-width='3'/><text x='110' y='108' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>송파</text><text x='200' y='108' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>강남</text><text x='290' y='108' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>서초</text><rect x='80' y='130' width='60' height='110' rx='8' fill='DOWN'/><rect x='170' y='130' width='60' height='69' rx='8' fill='DOWN'/><rect x='260' y='130' width='60' height='47' rx='8' fill='DOWN'/><text x='110' y='268' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.73%</text><text x='200' y='227' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.46%</text><text x='290' y='205' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.31%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "고가 주택일수록\n대출 문턱이 높아져요",
+          "body": "집값이 높은 곳일수록 대출이 먼저 빠듯해지면 살 사람이 줄어듭니다.\n\n정부는 15억 원을 넘는 고가 주택의 고위험 주택담보대출 위험가중치를 높이겠다고 예고했습니다. 2027년 1분기부터 적용될 예정입니다.\n\n대출 조건이 바뀌면 같은 집이라도 받을 수 있는 금액이 달라질 수 있습니다.\n\n같은 서울이라도 지역과 단지마다 흐름이 달라서 숫자를 함께 확인하는 것이 중요합니다.",
+          "svg": "<circle cx='90' cy='120' r='40' fill='none' stroke='ACC' stroke-width='5'/><polyline points='76,120 86,130 104,110' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='200' cy='120' r='40' fill='none' stroke='ACC' stroke-width='5'/><polyline points='186,120 196,130 214,110' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='310' cy='120' r='40' fill='none' stroke='UP' stroke-width='5'/><text x='310' y='134' text-anchor='middle' font-size='40' font-weight='900' fill='UP'>?</text><text x='90' y='192' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>대출 규제</text><text x='200' y='192' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>고가 주택</text><text x='310' y='192' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>2027년 적용</text><line x1='60' y1='224' x2='340' y2='224' stroke='MUTED' stroke-width='3'/><text x='200' y='262' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>대출 문턱이 먼저</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "집값 흐름은\n차분히 함께 살펴요",
+          "body": "• 같은 지역이라도 단지별 거래 가격을 여러 번 확인하기\n• 대출 조건이 바뀌는 시점을 은행 공지로 확인하기\n\n이 내용은 집을 사거나 팔라는 권유가 아닙니다.\n\n대출 상품과 금리 조건은 은행마다 다르니 직접 비교해 보세요.\n\n가격이 흔들릴 때는 한 번의 뉴스보다 몇 주 동안의 흐름을 보는 편이 낫습니다.\n\n집값은 발표 한 번에 움직이지 않습니다. 숫자의 흐름을 함께 보며 차근차근 판단해요.",
+          "svg": "<polygon points='140,150 200,90 260,150 260,240 140,240' fill='none' stroke='INK' stroke-width='6' stroke-linejoin='round'/><rect x='184' y='190' width='32' height='50' fill='MUTED'/><polyline points='168,134 192,158 232,118' fill='none' stroke='ACC' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><line x1='60' y1='262' x2='340' y2='262' stroke='MUTED' stroke-width='3'/><text x='200' y='290' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>함께 확인해요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "수출 규제 법안에 반도체주만 하락",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "지수는 올랐는데\n반도체는 내렸어요",
+          "body": "미국 주식을 보는 분들께는 지수와 업종이 따로 움직인 하루였습니다.\n\n12월 24일(현지) 다우는 0.86%, S&P500은 0.71%, 나스닥은 0.63% 올랐습니다. 크리스마스이브라 오후 1시에 일찍 마감했습니다.\n\n같은 날 필라델피아 반도체지수는 0.9% 내렸습니다.\n\n지수가 오를 때도 업종마다 흐름이 갈린다는 점을 기억해 두면 좋습니다. 하루의 등락만으로 시장 방향을 단정하기는 어렵습니다.",
+          "svg": "<text x='200' y='40' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>12월 24일(현지) 등락률</text><line x1='50' y1='160' x2='350' y2='160' stroke='MUTED' stroke-width='3'/><rect x='55' y='83.6' width='56' height='76.4' rx='8' fill='UP'/><rect x='133' y='96.9' width='56' height='63.1' rx='8' fill='UP'/><rect x='211' y='104' width='56' height='56' rx='8' fill='UP'/><rect x='289' y='160' width='56' height='80' rx='8' fill='DOWN'/><text x='83' y='73' text-anchor='middle' font-size='20' font-weight='900' fill='UP'>+0.86%</text><text x='161' y='87' text-anchor='middle' font-size='20' font-weight='900' fill='UP'>+0.71%</text><text x='239' y='94' text-anchor='middle' font-size='20' font-weight='900' fill='UP'>+0.63%</text><text x='317' y='266' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.9%</text><text x='83' y='292' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>다우</text><text x='161' y='292' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>S&amp;P</text><text x='239' y='292' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>나스닥</text><text x='317' y='292' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>반도체</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "수출 규제 법안이\n반도체주를 눌렀어요",
+          "body": "반도체는 AI 투자와 직결된 업종이라 수출 규제 소식에 민감합니다.\n\n원인은 미국 의회가 통과시킨 '2026 수출통제 현대화법'입니다. 상원은 20일, 하원은 21일 만장일치로 통과시켜 백악관으로 보냈습니다.\n\n법안에는 첨단 AI 칩 수출 허가 요건과 원격 접속 제한이 담겼습니다. ASML과 인텔, AMD 등 반도체주도 함께 내렸습니다.\n\n중국은 서명하면 반격하겠다고 경고했습니다.",
+          "svg": "<circle cx='90' cy='110' r='40' fill='none' stroke='ACC' stroke-width='5'/><polyline points='76,110 86,120 104,100' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='200' cy='110' r='40' fill='none' stroke='ACC' stroke-width='5'/><polyline points='186,110 196,120 214,100' fill='none' stroke='ACC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='310' cy='110' r='40' fill='none' stroke='UP' stroke-width='5'/><text x='310' y='124' text-anchor='middle' font-size='40' font-weight='900' fill='UP'>?</text><text x='90' y='182' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>상원 통과</text><text x='200' y='182' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>하원 통과</text><text x='310' y='182' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>대통령 서명</text><line x1='60' y1='214' x2='340' y2='214' stroke='MUTED' stroke-width='3'/><text x='200' y='256' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>AI 칩 수출 규제 강화</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "규제 뉴스에도\n큰 흐름을 봐요",
+          "body": "• 보유 업종이 한쪽에 몰려 있는지 확인하기\n• 규제 발표와 서명 일정을 미리 확인하기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n규제 뉴스는 하루 만에 방향이 바뀌기도 합니다. 제목보다 본문과 발표 일정을 먼저 확인해 보세요. 지수가 좋은 날에도 내 업종이 약할 수 있으니, 평소 점검 기준을 정해 두면 마음이 덜 흔들려요.\n\n흔들릴 때일수록 큰 흐름을 함께 차분히 살펴봐요.",
+          "svg": "<rect x='50' y='44' width='300' height='50' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><rect x='70' y='54' width='28' height='28' rx='6' fill='none' stroke='ACC' stroke-width='4'/><polyline points='75,68 81,74 93,60' fill='none' stroke='ACC' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><text x='115' y='76' font-size='22' font-weight='800' fill='INK'>업종 쏠림 확인</text><rect x='50' y='112' width='300' height='50' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><rect x='70' y='122' width='28' height='28' rx='6' fill='none' stroke='ACC' stroke-width='4'/><polyline points='75,136 81,142 93,128' fill='none' stroke='ACC' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><text x='115' y='144' font-size='22' font-weight='800' fill='INK'>발표 일정 체크</text><rect x='50' y='180' width='300' height='50' rx='12' fill='none' stroke='MUTED' stroke-width='3'/><rect x='70' y='190' width='28' height='28' rx='6' fill='none' stroke='ACC' stroke-width='4'/><polyline points='75,204 81,210 93,196' fill='none' stroke='ACC' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><text x='115' y='212' font-size='22' font-weight='800' fill='INK'>큰 흐름 보기</text><text x='200' y='268' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>함께 차분히 살펴요</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "강남3구·한강벨트 하락폭 확대 (SBS Biz)",
+      "url": "https://biz.sbs.co.kr/amp/article/20000354851"
+    },
+    {
+      "name": "송파 -0.73%·강남 -0.46%·서초 -0.31% (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10979580"
+    },
+    {
+      "name": "양천·영등포도 하락 전환…서울 절반이 떨어졌다 (머니투데이)",
+      "url": "https://www.mt.co.kr/estate/2026/12/24/2026122410360397028"
+    },
+    {
+      "name": "내년부터 15억원 넘는 주택대출, 더 깐깐해진다 (SBS Biz)",
+      "url": "https://biz.sbs.co.kr/amp/article/20000352104"
+    },
+    {
+      "name": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상 [뉴욕마감] (머니투데이)",
+      "url": "https://www.mt.co.kr/world/2026/12/25/2026122503454784105"
+    },
+    {
+      "name": "트럼프 반도체 수출통제법 곧 서명…거부권 시사 하루만에 백기 (머니투데이)",
+      "url": "https://www.mt.co.kr/world/2026/12/25/2026122502550932463"
+    },
+    {
+      "name": "트럼프, 반도체 수출통제법 서명 결정…中은 단호한 대응 경고 (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2665345"
+    }
+  ]
+}
