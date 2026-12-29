@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-29",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "내년 집값, 지역마다 엇갈린다",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "내년 집값, 지역마다\n다르게 움직여요",
+          "body": "집을 사거나 갈아탈 계획이 있다면 전국 평균보다 내 지역 흐름을 먼저 봐야 하는 소식입니다.\n\n주택산업연구원은 12월 23일 내년 집값 전망에서 전국은 0.6% 하락, 서울은 0.5% 상승을 예상했습니다.\n\n수도권은 0.7%, 지방은 0.6% 하락으로 내다봤습니다. 같은 나라 안에서도 방향이 엇갈리는 셈입니다.",
+          "svg": "<text x='200' y='40' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>2027년 집값 전망</text><line x1='40' y1='150' x2='360' y2='150' stroke='MUTED' stroke-width='3'/><rect x='58' y='150' width='44' height='48' rx='8' fill='DOWN'/><rect x='138' y='110' width='44' height='40' rx='8' fill='UP'/><rect x='218' y='150' width='44' height='56' rx='8' fill='DOWN'/><rect x='298' y='150' width='44' height='48' rx='8' fill='DOWN'/><text x='80' y='222' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.6%</text><text x='160' y='100' text-anchor='middle' font-size='22' font-weight='900' fill='UP'>+0.5%</text><text x='240' y='230' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.7%</text><text x='320' y='222' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>-0.6%</text><text x='80' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>전국</text><text x='160' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>서울</text><text x='240' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>수도권</text><text x='320' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>지방</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "대출금리가 움직이면\n집값도 흔들려요",
+          "body": "집값은 대출금리와 가깝게 움직이는 경향이 있습니다.\n\n주택산업연구원은 대출금리와 수도권 집값의 상관계수가 -0.65라고 분석했습니다. 음수라서 금리가 오르면 집값은 내려가는 쪽으로 함께 움직였다는 뜻입니다.\n\n그래서 금리와 대출 조건이 내년 집값 흐름을 가르는 핵심으로 꼽힙니다.",
+          "svg": "<rect x='40' y='90' width='130' height='90' rx='16' fill='none' stroke='UP' stroke-width='5'/><text x='105' y='128' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>대출금리</text><text x='105' y='162' text-anchor='middle' font-size='34' font-weight='900' fill='UP'>↑</text><line x1='182' y1='135' x2='216' y2='135' stroke='MUTED' stroke-width='5'/><polyline points='204,123 218,135 204,147' fill='none' stroke='MUTED' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='230' y='90' width='130' height='90' rx='16' fill='none' stroke='DOWN' stroke-width='5'/><text x='295' y='128' text-anchor='middle' font-size='19' font-weight='800' fill='INK'>수도권 집값</text><text x='295' y='162' text-anchor='middle' font-size='34' font-weight='900' fill='DOWN'>↓</text><line x1='60' y1='212' x2='340' y2='212' stroke='MUTED' stroke-width='3'/><text x='200' y='252' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>상관계수 -0.65</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "상반기 약세, 하반기\n회복 흐름을 봐요",
+          "body": "• 내 지역과 전국 전망의 차이를 함께 확인하기\n• 금리와 대출 조건이 바뀌는 시점을 은행 공지로 확인하기\n\n전망은 예측일 뿐 정해진 결과가 아닙니다.\n\n발표 한 번보다 몇 달 동안의 거래 흐름을 함께 보면 판단이 덜 흔들려요. 집값은 한꺼번에 움직이지 않으니 차분히 살펴봐요.",
+          "svg": "<line x1='60' y1='150' x2='340' y2='150' stroke='MUTED' stroke-width='4'/><circle cx='110' cy='150' r='18' fill='DOWN'/><circle cx='200' cy='150' r='18' fill='MUTED'/><circle cx='290' cy='150' r='18' fill='UP'/><text x='110' y='200' text-anchor='middle' font-size='22' font-weight='800' fill='DOWN'>상반기</text><text x='200' y='200' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>전망 확인</text><text x='290' y='200' text-anchor='middle' font-size='22' font-weight='800' fill='UP'>하반기</text><line x1='60' y1='228' x2='340' y2='228' stroke='MUTED' stroke-width='3'/><text x='200' y='268' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>차분히 함께 살펴요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "쿠바 공습·반도체 규제에 나스닥 하락",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "3대 지수가 모두 내렸어요\n반도체 지수만 올랐어요",
+          "body": "미국 주식을 보는 분들께는 하루 흐름이 엇갈린 날이었습니다.\n\n12월 28일(현지) 다우는 0.11%, S&P500은 0.16%, 나스닥은 0.38% 내렸습니다. 다우 종가는 50,481.92입니다.\n\n그런데 필라델피아 반도체지수는 0.84% 올라 9,825.07에 마감했습니다.\n\n지수가 같은 방향으로 움직이지 않는 날은 업종을 따로 봐야 합니다.",
+          "svg": "<text x='200' y='36' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>12월 28일 등락률</text><line x1='40' y1='160' x2='360' y2='160' stroke='MUTED' stroke-width='3'/><rect x='58' y='160' width='44' height='11' rx='4' fill='DOWN'/><rect x='138' y='160' width='44' height='16' rx='4' fill='DOWN'/><rect x='218' y='160' width='44' height='38' rx='4' fill='DOWN'/><rect x='298' y='76' width='44' height='84' rx='4' fill='UP'/><text x='80' y='196' text-anchor='middle' font-size='20' font-weight='900' fill='DOWN'>-0.11%</text><text x='160' y='200' text-anchor='middle' font-size='20' font-weight='900' fill='DOWN'>-0.16%</text><text x='240' y='222' text-anchor='middle' font-size='20' font-weight='900' fill='DOWN'>-0.38%</text><text x='320' y='66' text-anchor='middle' font-size='20' font-weight='900' fill='UP'>+0.84%</text><text x='80' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>다우</text><text x='160' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>S&amp;P</text><text x='240' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>나스닥</text><text x='320' y='262' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>반도체</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "지정학 긴장과 수출 규제가\n기술주를 눌렀어요",
+          "body": "쿠바 공습으로 지정학 긴장이 커졌습니다. 같은 날 미국이 중국에 대한 첨단 AI 반도체 수출 규제를 강화하면서 기술주 투자심리가 눌렸습니다.\n\nAI 칩을 다루는 기업은 규제 하나에도 사업 환경이 바뀔 수 있어 투자자들이 민감하게 반응합니다.\n\n다만 반도체지수는 규제 뉴스에도 올랐습니다. 하루의 뉴스만으로 시장 방향을 단정하기는 어렵습니다.",
+          "svg": "<rect x='50' y='50' width='130' height='70' rx='14' fill='none' stroke='ACC' stroke-width='5'/><text x='115' y='92' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>쿠바 공습</text><rect x='220' y='50' width='130' height='70' rx='14' fill='none' stroke='ACC' stroke-width='5'/><text x='285' y='80' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>대중 반도체</text><text x='285' y='106' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>수출 규제</text><line x1='115' y1='120' x2='200' y2='170' stroke='MUTED' stroke-width='4'/><line x1='285' y1='120' x2='200' y2='170' stroke='MUTED' stroke-width='4'/><rect x='120' y='170' width='160' height='56' rx='14' fill='none' stroke='DOWN' stroke-width='5'/><text x='200' y='206' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>기술주 하락</text><text x='200' y='262' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>투자심리 위축</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "지수와 업종을\n나눠서 살펴요",
+          "body": "• 보유한 업종이 한쪽에 몰려 있는지 확인하기\n• 지수 등락과 업종 등락을 따로 기록해 보기\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n하루 등락에 흔들리기보다 여러 날의 흐름을 함께 살펴봐요. 지수가 내린 날에도 업종마다 결과가 다를 수 있다는 점을 기억해요.",
+          "svg": "<rect x='50' y='70' width='130' height='110' rx='14' fill='none' stroke='MUTED' stroke-width='4'/><text x='115' y='115' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>3대 지수</text><text x='115' y='148' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>전체 흐름</text><rect x='220' y='70' width='130' height='110' rx='14' fill='none' stroke='ACC' stroke-width='4'/><text x='285' y='115' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>반도체</text><text x='285' y='148' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>업종 흐름</text><text x='200' y='132' text-anchor='middle' font-size='40' font-weight='900' fill='ACC'>/</text><line x1='60' y1='212' x2='340' y2='212' stroke='MUTED' stroke-width='3'/><text x='200' y='252' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>따로 보면 흐름이 보여요</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "내년 전국 집값 0.6% 하락…서울은 0.5% 상승 (뉴시스)",
+      "url": "https://www.newsis.com/view/NISX20261223_0003920778"
+    },
+    {
+      "name": "내년 집값 상저하고…공급 부족 땐 2028년 급등 우려 (뉴시스)",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921194"
+    },
+    {
+      "name": "[뉴욕마감] 美 쿠바 공습·대중 반도체 규제에 하락…나스닥 0.38%↓ (아주경제)",
+      "url": "https://www.ajunews.com/view/20261229072105256"
+    },
+    {
+      "name": "[뉴욕증시 브리핑] 다우존스 50,481.92 마감…반도체 규제와 쿠바 공습에 하락 (서울경제 머니)",
+      "url": "https://www.senmoney.co.kr/news/100417"
+    },
+    {
+      "name": "[뉴욕마감]나스닥 0.38% 하락…美 쿠바 공습·대중 반도체 규제 (네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20261229n03039"
+    }
+  ]
+}
