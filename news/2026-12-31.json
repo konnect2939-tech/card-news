@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-31",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "주담대 금리 7개월 만에 하락, 가계대출은 최고",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "주담대 금리는 내렸지만\n가계대출 금리는 올랐어요",
+          "body": "집을 사거나 옮기려는 분들께 대출 이자는 가장 큰 고민입니다.\n\n한국은행에 따르면 11월 기준 예금은행 주택담보대출 금리는 4.96%로 전월보다 0.02%p 내려 7개월 만에 떨어졌습니다.\n\n그런데 신용대출과 보증대출 금리가 오르면서 전체 가계대출 금리는 5.11%로 올랐습니다. 2023년 2월(5.22%) 이후 가장 높은 수준입니다.",
+          "svg": "<text x='200' y='70' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>주택담보대출 (11월)</text><text x='200' y='128' text-anchor='middle' font-size='56' font-weight='900' fill='DOWN'>4.96%</text><text x='200' y='156' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>7개월 만에 하락</text><line x1='60' y1='180' x2='340' y2='180' stroke='MUTED' stroke-width='3'/><text x='200' y='214' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>전체 가계대출</text><text x='200' y='268' text-anchor='middle' font-size='56' font-weight='900' fill='UP'>5.11%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "대출 종류마다 금리가\n다르게 움직였어요",
+          "body": "장기 시장금리가 내리면서 고정형 주담대 금리는 5.01%로 0.12%p 내려 14개월 만에 하락 전환했습니다.\n\n하지만 같은 기간 신용대출과 보증대출 금리는 올랐습니다. 신규취급액 기준 예대금리차도 1.10%p로 0.08%p 넓어졌습니다.\n\n대출은 상품마다 금리가 다르게 움직인다는 점을 기억해요.",
+          "svg": "<rect x='40' y='70' width='150' height='84' rx='14' fill='none' stroke='DOWN' stroke-width='5'/><text x='115' y='104' text-anchor='middle' font-size='19' font-weight='800' fill='INK'>고정형 주담대</text><text x='115' y='140' text-anchor='middle' font-size='32' font-weight='900' fill='DOWN'>5.01%</text><rect x='210' y='70' width='150' height='84' rx='14' fill='none' stroke='UP' stroke-width='5'/><text x='285' y='104' text-anchor='middle' font-size='17' font-weight='800' fill='INK'>신용·보증대출</text><text x='285' y='140' text-anchor='middle' font-size='24' font-weight='900' fill='UP'>금리 상승</text><line x1='60' y1='190' x2='340' y2='190' stroke='MUTED' stroke-width='3'/><text x='200' y='236' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>가계대출 금리 5.11%</text><text x='200' y='268' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>3년 9개월 만에 최고</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "금리 흐름을 나눠 보고\n대출 계획을 세워요",
+          "body": "한국은행은 장기물 금리가 최근 3개월 하락세를 이어가고 있어 고정형 주담대 금리도 내려갈 가능성이 있다고 봤습니다.\n\n다만 이는 전망이라 금리는 앞으로 발표되는 통계와 시장 흐름에 따라 달라질 수 있습니다.\n\n대출 금리는 하루 소식보다 몇 달의 흐름을 함께 보면 판단이 덜 흔들려요. 차분히 함께 살펴봐요.",
+          "svg": "<polyline points='60,110 150,140 240,162 340,200' fill='none' stroke='DOWN' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='60' cy='110' r='8' fill='DOWN'/><circle cx='150' cy='140' r='8' fill='DOWN'/><circle cx='240' cy='162' r='8' fill='DOWN'/><circle cx='340' cy='200' r='8' fill='DOWN'/><text x='200' y='60' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>장기금리 3개월 하락</text><line x1='60' y1='236' x2='340' y2='236' stroke='MUTED' stroke-width='3'/><text x='200' y='272' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>차분히 함께 살펴요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "산타랠리 무산, 다우 5만 선 무너져",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "산타랠리 기대가 꺾여\n다우 5만 선이 깨졌어요",
+          "body": "미국 주식을 보는 분들께는 연말 기대가 꺾인 날입니다.\n\n12월 30일(현지) 다우존스30은 49,962.51로 0.98% 내려 5만 선을 내줬습니다. S&P500은 7,331.44로 0.84%, 나스닥 종합은 24,729.82로 0.83% 내렸습니다.\n\n3대 지수가 사흘 연속 하락했습니다.",
+          "svg": "<text x='200' y='40' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>12월 30일 마감 (현지)</text><text x='60' y='92' font-size='24' font-weight='900' fill='INK'>다우</text><text x='340' y='92' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.98%</text><line x1='60' y1='116' x2='340' y2='116' stroke='MUTED' stroke-width='3'/><text x='60' y='168' font-size='24' font-weight='900' fill='INK'>S&amp;P500</text><text x='340' y='168' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.84%</text><line x1='60' y1='192' x2='340' y2='192' stroke='MUTED' stroke-width='3'/><text x='60' y='244' font-size='24' font-weight='900' fill='INK'>나스닥</text><text x='340' y='244' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.83%</text><text x='200' y='280' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>사흘째 하락</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "연말 차익실현과\n반도체 약세가 겹쳤어요",
+          "body": "연말 차익실현 매물이 늘어난 날이었습니다.\n\n필라델피아 반도체지수는 1.49% 내리며 기술주 약세를 이끌었습니다. 연준의 12월 FOMC 회의록 공개도 투자심리에 부담을 준 것으로 보도됐습니다.\n\n여러 악재가 겹치면 하락 폭이 커지기 쉽다는 점을 기억해 두면 좋습니다.",
+          "svg": "<rect x='40' y='60' width='130' height='70' rx='14' fill='none' stroke='ACC' stroke-width='5'/><text x='105' y='92' text-anchor='middle' font-size='17' font-weight='800' fill='INK'>연말 차익실현</text><text x='105' y='118' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>매물 증가</text><rect x='230' y='60' width='130' height='70' rx='14' fill='none' stroke='DOWN' stroke-width='5'/><text x='295' y='92' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>반도체 지수</text><text x='295' y='120' text-anchor='middle' font-size='26' font-weight='900' fill='DOWN'>-1.49%</text><line x1='105' y1='130' x2='170' y2='180' stroke='MUTED' stroke-width='4'/><line x1='295' y1='130' x2='230' y2='180' stroke='MUTED' stroke-width='4'/><rect x='110' y='180' width='180' height='60' rx='14' fill='none' stroke='DOWN' stroke-width='5'/><text x='200' y='217' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>지수 동반 하락</text><text x='200' y='268' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>연준 회의록 공개도 겹침</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "이 소식은 공부 자료로\n차분히 살펴봐요",
+          "body": "이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다.\n\n이런 점을 함께 확인해 보세요.\n• 금리 흐름이 며칠이 아니라 여러 날 이어지는지\n• 반도체 등 기술주 약세가 계속되는지\n\n한 번의 마감 소식보다 흐름을 보는 습관이 판단을 도와줘요. 함께 공부해요.",
+          "svg": "<circle cx='186' cy='120' r='60' fill='none' stroke='ACC' stroke-width='6'/><line x1='229' y1='163' x2='276' y2='210' stroke='ACC' stroke-width='12' stroke-linecap='round'/><text x='186' y='116' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>흐름</text><text x='186' y='146' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>여러 날</text><line x1='60' y1='240' x2='340' y2='240' stroke='MUTED' stroke-width='3'/><text x='200' y='274' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>차분히 함께 살펴요</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "주담대 금리 7개월 만에 하락 … 가계대출 금리는 5.11%로 상승 (뉴데일리)",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950139.html"
+    },
+    {
+      "name": "주택담보대출 금리 7개월 만에 하락…고정형 비중 40%대 (JKN)",
+      "url": "https://news.jkn.co.kr/post/1206701"
+    },
+    {
+      "name": "결국 '5만선' 무너진 다우…뉴욕증시 '3대 지수' 사흘째 하락 (WOWTV)",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310002"
+    },
+    {
+      "name": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓ (서울신문)",
+      "url": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500002"
+    },
+    {
+      "name": "[뉴욕증시] \"산타는 없었다\"...다우 493P 급락하며 5만 선 붕괴 (글로벌이코노믹)",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612310643061938e250e8e188_1"
+    }
+  ]
+}
