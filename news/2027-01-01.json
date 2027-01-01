@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "1월부터 DSR 소득 기준 강화, 대출 한도 줄 수도",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "새해부터 대출 계산이\n더 깐깐해져요",
+          "body": "집을 사거나 갈아타려는 분들께 대출 한도는 가장 큰 관문입니다.\n\n2027년 1월 1일부터 DSR 소득 산정 기준이 강화됩니다. DSR은 연소득에서 매년 갚아야 할 원리금이 차지하는 비율입니다.\n\n같은 소득이라도 빌릴 수 있는 돈이 줄 수 있어요. 매달 갚는 부담이 소득 대비 얼마인지가 대출 한도를 정하는 핵심이라, 소득 계산 방식이 바뀌면 체감이 큽니다.\n\n구체적인 기준은 은행에서 다시 확인해 보세요.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>2027년 대출 규칙</text><text x='200' y='130' text-anchor='middle' font-size='32' font-weight='900' fill='INK'>DSR 소득 기준</text><text x='200' y='192' text-anchor='middle' font-size='56' font-weight='900' fill='UP'>강화</text><line x1='60' y1='218' x2='340' y2='218' stroke='MUTED' stroke-width='3'/><text x='200' y='256' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>1월 1일부터 적용</text><text x='200' y='284' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>한도가 줄 수 있어요</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "고위험 대출에 대한\n은행 규제가 강해져요",
+          "body": "정부는 고위험 주담대에 대한 은행 자본 규제를 강화합니다. 2027년 1분기부터 대출액 4억 원 초과이면서 DSR 35%를 넘는 대출 등이 대상입니다.\n\n주택가격 25억 원을 넘고 LTV 40%를 넘는 주담대는 위험가중치가 최대 4배로 올라갑니다.\n\n대출액, DSR, LTV 조건을 함께 봐야 내 대출이 해당되는지 정확히 알 수 있어요.\n\n규제는 고액·고DSR 대출에 집중된다는 점을 기억해 두면 좋습니다.",
+          "svg": "<rect x='40' y='60' width='320' height='90' rx='14' fill='none' stroke='ACC' stroke-width='5'/><text x='200' y='98' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>고위험 주담대 기준</text><text x='200' y='132' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>4억 원 초과 · DSR 35% 초과</text><rect x='40' y='180' width='320' height='90' rx='14' fill='none' stroke='UP' stroke-width='5'/><text x='200' y='218' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>위험가중치</text><text x='200' y='254' text-anchor='middle' font-size='30' font-weight='900' fill='UP'>최대 4배</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "은행 창구에서 미리\n확인해 봐요",
+          "body": "정책이 바뀌는 만큼 미리 준비해 두면 도움이 됩니다.\n\n• 내 DSR과 대출 한도를 은행 창구에서 확인하기\n• 대환대출을 검토한다면 은행별 취급 여부 비교하기\n\n대출은 서두르기보다 차분히 준비할수록 부담이 줄어요.\n\n규제가 바뀌는 해일수록 정보를 먼저 챙기는 사람이 유리합니다. 함께 계획해 봐요.",
+          "svg": "<circle cx='200' cy='130' r='70' fill='none' stroke='ACC' stroke-width='6'/><text x='200' y='128' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>DSR 확인</text><text x='200' y='160' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>은행 창구에서</text><line x1='60' y1='236' x2='340' y2='236' stroke='MUTED' stroke-width='3'/><text x='200' y='272' text-anchor='middle' font-size='24' font-weight='900' fill='INK'>차근차근 준비해요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "산타랠리 실종, 3대 지수 나흘 연속 하락",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "산타랠리는 없었고\n3대 지수가 내렸어요",
+          "body": "미국 주식을 보는 분들께는 한 해의 마지막 거래일이 아쉽게 끝난 날입니다.\n\n12월 31일(현지) 다우존스30은 49,520.78로 441.73포인트(0.88%) 내렸습니다. S&P500은 7,265.61로 0.90%, 나스닥 종합은 24,493.17로 0.96% 내렸습니다.\n\n3대 지수가 나흘 연속 하락했습니다.\n\n세 지수가 모두 같은 방향으로 내려, 시장 전반의 분위기가 약했던 하루입니다.",
+          "svg": "<text x='200' y='40' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>12월 31일 마감 (현지)</text><text x='60' y='92' font-size='24' font-weight='900' fill='INK'>다우</text><text x='340' y='92' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.88%</text><line x1='60' y1='116' x2='340' y2='116' stroke='MUTED' stroke-width='3'/><text x='60' y='168' font-size='24' font-weight='900' fill='INK'>S&amp;P500</text><text x='340' y='168' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.90%</text><line x1='60' y1='192' x2='340' y2='192' stroke='MUTED' stroke-width='3'/><text x='60' y='244' font-size='24' font-weight='900' fill='INK'>나스닥</text><text x='340' y='244' text-anchor='end' font-size='28' font-weight='900' fill='DOWN'>-0.96%</text><text x='200' y='280' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>나흘 연속 하락</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "중동 긴장에 유가가 뛰고\n국채금리도 올랐어요",
+          "body": "이란에 대한 미국의 추가 공격 검토 보도로 국제유가가 급등했습니다.\n\n여기에 미국의 신규 구리 관세 우려와 미 국채금리 상승이 겹치며 투자심리가 위축됐습니다.\n\n새해 첫날(1월 1일)은 휴장이라 이번 주 거래일은 짧게 끝났습니다. 이란 관련 보도와 유가 움직임이 하루 종일 투자심리를 누른 셈입니다.\n\n여러 악재가 겹치면 하락이 길어질 수 있다는 점을 기억해요.",
+          "svg": "<rect x='110' y='46' width='180' height='56' rx='14' fill='none' stroke='ACC' stroke-width='5'/><text x='200' y='82' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>중동 긴장</text><line x1='200' y1='102' x2='200' y2='134' stroke='MUTED' stroke-width='4'/><rect x='110' y='134' width='180' height='56' rx='14' fill='none' stroke='UP' stroke-width='5'/><text x='200' y='170' text-anchor='middle' font-size='22' font-weight='900' fill='INK'>유가 급등</text><line x1='200' y1='190' x2='200' y2='222' stroke='MUTED' stroke-width='4'/><rect x='110' y='222' width='180' height='56' rx='14' fill='none' stroke='DOWN' stroke-width='5'/><text x='200' y='258' text-anchor='middle' font-size='22' font-weight='900' fill='DOWN'>지수 하락</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "하루 등락보다\n흐름을 함께 봐요",
+          "body": "하루 하락이 추세로 이어질지는 며칠 더 지켜봐야 알 수 있습니다.\n\n2026년 한 해 성적은 S&P500 6.13%, 나스닥 5.38%, 다우 3.03% 상승이었습니다. 하루의 등락과 연간 성적은 따로 읽어야 합니다.\n\n이 내용은 특정 종목을 사거나 팔라는 뜻이 아닙니다. 하루 내렸다고 투자 계획을 바꿀 필요는 없다는 점도 함께 생각해 보세요.\n\n차분히 함께 공부해요.",
+          "svg": "<text x='200' y='40' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>2026년 연간 상승률</text><rect x='65' y='117' width='70' height='123' fill='UP'/><text x='100' y='107' text-anchor='middle' font-size='18' font-weight='900' fill='UP'>+6.13%</text><text x='100' y='266' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>S&amp;P</text><rect x='165' y='132' width='70' height='108' fill='UP'/><text x='200' y='122' text-anchor='middle' font-size='18' font-weight='900' fill='UP'>+5.38%</text><text x='200' y='266' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>나스닥</text><rect x='265' y='179' width='70' height='61' fill='UP'/><text x='300' y='169' text-anchor='middle' font-size='18' font-weight='900' fill='UP'>+3.03%</text><text x='300' y='266' text-anchor='middle' font-size='18' font-weight='800' fill='INK'>다우</text><line x1='50' y1='240' x2='350' y2='240' stroke='MUTED' stroke-width='3'/>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "뉴욕증시, 연말 산타랠리 실종…3대 지수 나흘 연속 하락 (SENTV)",
+      "url": "https://www.sentv.co.kr/article/view/sentv202701010003"
+    },
+    {
+      "name": "[뉴욕증시] 이란 공습설·유가 폭등에 나스닥 236P 하락…'산타 랠리' 실종 (글로벌이코노믹)",
+      "url": "https://www.g-enews.com/article/World/2027/01/20270101063824929e250e8e188_1"
+    },
+    {
+      "name": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락 (네이트 뉴스)",
+      "url": "https://news.nate.com/view/20270101n03671"
+    },
+    {
+      "name": "[속보] 뉴욕증시, 하락⋯나스닥 0.96%↓ (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2667540"
+    },
+    {
+      "name": "고위험 주담대 규제 4배…내 집 마련·경매 3가지 (브런치)",
+      "url": "https://brunch.co.kr/@zlbu/56"
+    },
+    {
+      "name": "주담대 5%대·2027년 DSR 변경, 3가지 (브런치)",
+      "url": "https://brunch.co.kr/@zlbu/50"
+    },
+    {
+      "name": "고위험 주담대 자본규제…2027년 부동산 시장, 거래 위축 심화되나 (위클리서울)",
+      "url": "https://www.weeklyseoul.net/news/articleView.html?idxno=87836"
+    }
+  ]
+}
