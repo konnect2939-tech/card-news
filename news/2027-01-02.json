@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-02",
+  "topics": [
+    {
+      "tag": "REAL ESTATE",
+      "title": "규제지역 대출 한도, 집값 구간별로 달라요",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "내 집 마련 대출,\n얼마까지 받을 수 있을까요?",
+          "body": "집을 사거나 갈아타려는 분들에게 대출 한도는 가장 큰 고민입니다.\n\n2027년에도 규제지역 주택담보대출의 LTV(집값 대비 대출 비율) 40%, 은행권 DSR 40%가 그대로 유지된다는 보도가 나왔습니다.\n\n여기에 집값 구간별 한도까지 더해져, 같은 소득이어도 어떤 집을 보느냐에 따라 빌릴 수 있는 돈이 크게 달라집니다. 대출 조건을 미리 알아두면 상담 때 당황하지 않아요.",
+          "svg": "<text x='200' y='60' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>2027년에도 유지</text><text x='200' y='120' text-anchor='middle' font-size='30' font-weight='900' fill='INK'>LTV 40%</text><text x='200' y='170' text-anchor='middle' font-size='30' font-weight='900' fill='INK'>은행권 DSR 40%</text><line x1='60' y1='200' x2='340' y2='200' stroke='MUTED' stroke-width='3'/><text x='200' y='246' text-anchor='middle' font-size='24' font-weight='800' fill='ACC'>집값에 따라 한도가 달라요</text><text x='200' y='280' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>규제지역 기준</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "집값이 비쌀수록\n빌릴 수 있는 돈은 줄어요",
+          "body": "정부는 가계대출 증가를 누르려고 수도권·규제지역 주담대 한도를 집값 구간별로 나눠 줄였습니다.\n\n집값 15억 이하는 6억, 15억에서 25억 사이는 4억, 25억을 넘으면 2억까지만 빌릴 수 있습니다.\n\n그래서 고가 주택일수록 직접 준비해야 할 자금이 커집니다. 한도 기준이 어디인지 먼저 보는 것이 중요합니다.\n\n집값이 기준선을 넘는 순간 빌릴 수 있는 금액이 확 줄어들 수 있어, 매매 가격을 정할 때 이 계단을 함께 따져 보세요.",
+          "svg": "<text x='200' y='50' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>집값별 주담대 한도</text><rect x='65' y='100' width='70' height='150' rx='8' fill='ACC'/><rect x='165' y='150' width='70' height='100' rx='8' fill='ACC'/><rect x='265' y='200' width='70' height='50' rx='8' fill='ACC'/><line x1='50' y1='250' x2='350' y2='250' stroke='MUTED' stroke-width='3'/><text x='100' y='90' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>6억</text><text x='200' y='140' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>4억</text><text x='300' y='190' text-anchor='middle' font-size='26' font-weight='900' fill='INK'>2억</text><text x='100' y='280' text-anchor='middle' font-size='16' font-weight='800' fill='MUTED'>15억 이하</text><text x='200' y='280' text-anchor='middle' font-size='16' font-weight='800' fill='MUTED'>15~25억</text><text x='300' y='280' text-anchor='middle' font-size='16' font-weight='800' fill='MUTED'>25억 초과</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "내 대출 한도는\n은행에서 미리 확인해요",
+          "body": "정책 기준은 집값, 지역, 대출 종류에 따라 달라서 남의 사례로 판단하기 어렵습니다.\n\n• 내 집이 규제지역에 속하는지 먼저 확인하기\n• 은행 창구나 앱에서 예상 한도를 미리 계산해 보기\n\n정책이 바뀌는 시기일수록 공식 발표와 은행 안내를 함께 찾고, 차근차근 준비해 나가요.\n\n어렵게 느껴지는 용어도 하나씩 익혀 두면 다음 결정이 훨씬 편해집니다.",
+          "svg": "<circle cx='200' cy='110' r='60' fill='none' stroke='ACC' stroke-width='8'/><polyline points='170,112 192,134 232,90' fill='none' stroke='ACC' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><text x='200' y='212' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>미리 확인하면</text><text x='200' y='252' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>준비가 쉬워요</text>"
+        }
+      ]
+    },
+    {
+      "tag": "US STOCK",
+      "title": "연말 4거래일 연속 하락, 연간 상승은 유지",
+      "cards": [
+        {
+          "step": "ISSUE",
+          "headline": "올해 마지막 거래일에도\n미국 증시가 내렸어요",
+          "body": "연말에는 훈훈한 마무리를 기대한 분들이 많았습니다.\n\n그러나 2026년 12월 31일(현지) 뉴욕증시 3대 지수는 4거래일 연속 하락해 마감했습니다.\n\nS&P 500은 7,265.61로 0.90%, 다우는 49,520.78로 0.88%, 나스닥은 24,493.17로 0.96% 내렸습니다. 그래도 1년 전체로는 세 지수 모두 올랐습니다. 지수마다 움직임이 조금씩 달라, 세 지수를 함께 보면 흐름이 더 잘 보입니다.",
+          "svg": "<text x='200' y='70' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>12월 31일(현지) 마감</text><text x='200' y='130' text-anchor='middle' font-size='46' font-weight='900' fill='INK'>4일 연속 하락</text><line x1='60' y1='158' x2='340' y2='158' stroke='MUTED' stroke-width='3'/><text x='200' y='204' text-anchor='middle' font-size='26' font-weight='900' fill='DOWN'>S&amp;P 500  -0.90%</text><text x='200' y='244' text-anchor='middle' font-size='22' font-weight='800' fill='DOWN'>다우  -0.88%</text><text x='200' y='280' text-anchor='middle' font-size='22' font-weight='800' fill='DOWN'>나스닥  -0.96%</text>"
+        },
+        {
+          "step": "WHY",
+          "headline": "유가와 국채금리가\n증시를 눌렀어요",
+          "body": "이날 하락의 배경은 유가와 미국 국채금리였습니다. 이란에 대한 새 공습을 검토한다는 보도가 나오면서 유가가 5% 넘게 올랐습니다.\n\n유가가 오르면 물가 부담이 커지고, 금리가 높게 유지될 거라는 전망도 힘을 얻습니다.\n\n올해 S&P 500은 연간 6.1% 상승해 2022년 이후 가장 작은 상승률을 기록했습니다.\n\n같은 이유로 한 번에 크게 움직이는 날이 생길 수 있어, 원인을 아는 것이 중요합니다.",
+          "svg": "<text x='200' y='50' text-anchor='middle' font-size='20' font-weight='800' fill='MUTED'>올해 S&amp;P 500 연간</text><text x='200' y='130' text-anchor='middle' font-size='64' font-weight='900' fill='UP'>+6.1%</text><text x='200' y='176' text-anchor='middle' font-size='20' font-weight='800' fill='INK'>2022년 이후 최저 상승</text><line x1='60' y1='204' x2='340' y2='204' stroke='MUTED' stroke-width='3'/><text x='200' y='246' text-anchor='middle' font-size='22' font-weight='800' fill='INK'>원인: 유가 · 국채금리</text><text x='200' y='280' text-anchor='middle' font-size='18' font-weight='800' fill='MUTED'>이란 긴장 · 금리 전망</text>"
+        },
+        {
+          "step": "TOGETHER",
+          "headline": "흔들리는 날일수록\n원인부터 함께 살펴요",
+          "body": "하루 이틀 하락에 마음이 흔들리기 쉽습니다.\n\n지수를 움직이는 금리와 유가를 함께 보는 습관을 들이면 뉴스 하나에 놀라는 일이 줄어듭니다.\n\n투자의 기준은 내 목표와 감당할 수 있는 손실에서 출발한다는 점을 함께 기억해요.\n\n새해에도 뉴스를 읽고 스스로 판단하는 힘을 같이 키워 가요.",
+          "svg": "<circle cx='200' cy='110' r='60' fill='none' stroke='ACC' stroke-width='8'/><polyline points='170,112 192,134 232,90' fill='none' stroke='ACC' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><text x='200' y='212' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>원인부터 보면</text><text x='200' y='252' text-anchor='middle' font-size='28' font-weight='900' fill='INK'>마음이 덜 흔들려요</text>"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "name": "정부의 세 번째 부동산 대책, 주택대출 이렇게 달라져요 (핀다)", "url": "https://finda.co.kr/finposts/finance251015" },
+    { "name": "[이슈+]'보유'에서 '실거주'로 바뀐 2027 부동산 (비즈니스플러스)", "url": "https://businessplus.kr/news/articleView.html?idxno=122442" },
+    { "name": "세번째 부동산대책 발표...\"집값 15억 넘으면 주담대 한도 4억·25억 초과시 2억\" (파이낸셜신문)", "url": "https://www.efnews.co.kr/news/articleView.html?idxno=123956" },
+    { "name": "서울·경기 12곳 주담대 한도 축소…25억 초과 주택 2억 원까지만 (정책뉴스)", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148950959" },
+    { "name": "US Stocks End 2026 Lower for Fourth Straight Session; S&P 500 Gains Just 6.1% for the Year (BigGo Finance)", "url": "https://finance.biggo.com/news/a6a0f680-1bda-4722-8e6b-2cf95d4fe4d2" },
+    { "name": "US Stock Market Trend (January 1): Iran Tensions Push Oil Prices Higher, US Stocks End 2026 with Fourth Straight Decline (HTX)", "url": "https://www.htx.com/news/us-stock-market-trend-january-1-iran-tensions-push-oil-price-9U5seiQp/" }
+  ]
+}
